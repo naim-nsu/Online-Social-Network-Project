@@ -23,12 +23,12 @@ Scope: ±7 days around the six events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep, 19 
 7. 🤖 Daily news CSV in the shared format for the other teams.
 
 ## Thu 03.12 – status meeting 4
-- ✅ Sixth event added (01.12, Prof. Hacker): Anthropic Nasdaq listing, 19 Nov, window 12–26 Nov, own export in `data/ipo/` (218 stories, 121 full texts, 71 relevant with the same validated Sonnet filter). Added to `data/news_daily_counts.csv`. 🤖 Still open: add it to the BERTopic run; draw the ~80 double-coding articles from all six windows.
 - ✅ Pilot reconciliation (01.12): all 41 disagreements resolved with the v2 codes → codebook v2 final. Team is now three coders (Naim, Adnan, Abid).
 8. 🤖 Reliability set: 10 fresh articles (D01–D10, 64 statements), `data/coding/coding_rel1_<coder>.xlsx`. 🧑 All three code it independently with v2. 🤖 `pipeline/compare_rel.py` → Krippendorff's α (fallback if argument α < 0.67: codebook v2, section 8).
-9. 🧑 Double coding of ~80 further articles across six windows in rotating pairs (Naim + Adnan, Adnan + Abid, Naim + Abid; ~27 each; ~63 articles per person in total). 🧑 Resolve disagreements → gold standard (~90 articles).
-10. 🧑 First BERTopic results: topics labelled and mapped to the seven themes.
-11. 🤖 Daily theme shares (from the labelled topics) added to the shared CSV for the other teams.
+- ✅ Sixth event window (Anthropic Nasdaq listing, 19 Nov): export 12–26 Nov through the pipeline in `data/ipo/` → 218 stories, 121 full texts, **71 relevant** (48 before, 23 after); daily counts extended to 26 Nov.
+9. 🤖 ✅ Sample of 80 articles across all six windows (`data/08_coding_sample.csv`) and pair sheets `data/coding/coding_pair{1,2,3}_<coder>.xlsx`. 🧑 Double coding in rotating pairs (pair 1 Naim + Adnan, pair 2 Adnan + Abid, pair 3 Naim + Abid; 26–27 articles each; coders find the statements themselves). 🧑 Resolve disagreements → gold standard (~90 articles).
+10. ✅ First BERTopic results: 23 topics labelled, side-marked and mapped to the themes (`07_topic_labels.csv`). Listing-window paragraphs assigned to the same topics with a classifier (`assign_new_topics.py`, 72% agreement with BERTopic in 5-fold CV). No topic maps to **economy** → open point.
+11. ✅ Daily theme counts in `news_daily_counts.csv` (`daily_themes.py`): relevant articles per day with ≥1 paragraph in each theme; per-article themes in `07_article_themes.csv`.
 
 ## Thu 17.12 – status meeting 5
 12. 🤖 LLM statement extraction (Anthropic, JSON schema); 🧑 run on all relevant articles.

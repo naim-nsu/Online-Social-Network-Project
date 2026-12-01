@@ -217,7 +217,7 @@ One row per statement, in one Excel sheet per coder.
    - none (A0)
 
    The fine codes stay in the data. If stance or actor type fail, refine the rule before the pair blocks start.
-5. **Double coding in rotating pairs:** ~80 further articles across all six windows, split into three blocks of ~27: Naim + Adnan, Adnan + Abid, Naim + Abid. That is about 63 articles per person, including the reliability set. Krippendorff's α is reported over all ~90 articles.
+5. **Double coding in rotating pairs:** 80 further articles (`data/08_coding_sample.csv`), stratified by window and before/after (13 per window, 15 for 13 Sep; articles over 2,500 words left out, 2.8%), in three blocks: pair 1 Naim + Adnan (A01–A27), pair 2 Adnan + Abid (B01–B27), pair 3 Naim + Abid (C01–C26). About 63 articles per person, including the reliability set. Here the coders **find the statements themselves**, so the gold standard also tests which statements the LLM extraction finds; statements are matched across coders by article and actor. Krippendorff's α is reported over all ~90 articles.
 6. **Gold standard:** each pair resolves its disagreements (the reliability set by all three); the resolved codes (~90 articles, ~250 statements) validate the LLM extraction (F1 per variable).
 
 For agreement on "Codable?", percent agreement is reported next to α, because almost all pre-identified rows are codable and chance-corrected measures collapse when one value dominates.
