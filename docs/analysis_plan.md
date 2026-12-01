@@ -10,7 +10,8 @@ _Who says what, about which themes, and who leads the debate? News media in the 
 - **Text analyses use only the ±7-day windows** around the five events (event day counts as "after"; decided 12.11): 1,083 full texts.
 - **Relevance filter done (18.11):** the keyword cutoff kept everything, so relevance is decided by an LLM (Anthropic, Claude Sonnet 5.5), validated on 100 double-coded gold labels (kappa 0.69, recall 0.96). **907 of 1,083 articles are relevant.** Details: `pipeline/relevance_check.md`.
 - **3 and 13 Sep form one September episode with three periods** (decided 18.11), see 3.4.
-- **Codebook v1** (18.11): `docs/codebook_v1.md`. Stance is pro / anti / neutral; one argument per statement (A1–A10).
+- **Codebook v2** (01.12, after the pilot): `docs/codebook_v2.md` (v1 kept). Stance is pro / anti / neutral, decided per actor per article; one argument per statement (A0–A10). Team is now three coders.
+- **Joint COIN question (19.11):** the three teams are already discussing the joint lead/lag analysis and plan to run it together in the week of 17.12 (section 5.2).
 
 **Scope decisions (v3, 3 Nov):**
 
@@ -77,12 +78,13 @@ The old H3 ("coverage rises after events") is no longer a hypothesis. It stays a
 
 ### 3.2 Statements: who says what (RQ1, RQ2)
 
-- **Codebook v1** (`docs/codebook_v1.md`). The unit is one statement (one actor + one stance + one argument per article). Variables:
+- **Codebook v2** (`docs/codebook_v2.md`, revised after the pilot on 01.12; v1 kept). The unit is one statement (one actor + one stance + one argument per article). Variables:
   - actor, actor_org
   - actor type: industry / academia / civil society / government & politics / international organisation / media & other
-  - stance: pro / anti / neutral (a pause supported under a condition counts as pro; "not unless rivals stop too" counts as anti)
-  - argument: one of ten categories (A1–A10), each mapped to a BERTopic theme
-- **Gold standard.** About 80–120 articles, double-coded by all four members in two pairs. Target Krippendorff's α ≥ 0.67 per variable, ideally ≥ 0.80.
+  - stance: pro / anti / neutral, decided once per actor per article (a pause supported under a condition counts as pro; "not unless rivals stop too" counts as anti)
+  - argument: A0 (no argument) or one of ten categories (A1–A10), each mapped to a BERTopic theme; reason first, governance design (A10) only when no reason is given
+- **Pilot (01.12).** Two coders, 10 articles, 52 statements with v1: actor type kappa 0.81, stance 0.55, argument 0.33 → v2. Disagreements reconciled into anchor examples.
+- **Gold standard.** About 90 articles: a reliability set of 10 coded by all three coders, then ~80 double-coded in rotating pairs (codebook v2, section 8). Target Krippendorff's α ≥ 0.67 per variable, ideally ≥ 0.80.
 - **Automated extraction** on the remaining relevant articles:
   - LLM-assisted extraction to JSON with the Anthropic API (Claude Haiku / Sonnet 5.5), validated against the gold standard with F1 and accuracy per variable.
   - Fallback without an LLM: spaCy NER and quote rules for the actor, plus a small classifier for stance. (Not needed: the team confirmed LLM API access on 2026-11-03.)
@@ -114,9 +116,10 @@ The old H3 ("coverage rises after events") is no longer a hypothesis. It stays a
 |---|---|
 | **Thu 05.11** | Present the query log, key events, coverage table and this plan. Agree on the shared format with the other teams |
 | **Thu 19.11** | Relevance filter done and validated (907 relevant). Codebook v1 |
-| **26.11 (team, no meeting)** | Codebook pilot on 10 articles → v2. First BERTopic run. Daily news CSV for the other teams |
-| **Thu 03.12** | Double coding and α done, gold standard. BERTopic topics labelled. Go / no-go for the joint lead/lag part |
-| **Thu 17.12** | Automated extraction validated. Topics labelled |
+| **26.11–01.12 (team, no meeting)** | ✅ Codebook pilot on 10 articles → v2. First BERTopic run. Daily news CSV for the other teams |
+| **Thu 03.12** | Pilot results and codebook v2; reliability set (10 articles, three coders) under way. BERTopic topics labelled. Export for the sixth event window (Anthropic listing) |
+| **By 17.12** | Double coding in rotating pairs and α done, gold standard |
+| **Thu 17.12** | Automated extraction validated. Joint COIN lead/lag analysis with the other two teams |
 | **Christmas break** | Write Introduction, Related work, Hypotheses, Method |
 | **Thu 07.01** | H1–H3 results, first H4 / H5 numbers |
 | **Thu 28.01.2027** | Final presentation (15 to 20 slides, 10 to 12 min) |
@@ -135,9 +138,9 @@ The old H3 ("coverage rises after events") is no longer a hypothesis. It stays a
 3. Can Bluesky (search API, `since`/`until`) and Hacker News (Algolia API) cover 1 Jun to 26 Oct with timestamps and URLs?
 4. **Overlap:** Project C originally covered Hacker News *and* Bluesky. Do both other teams now work on Bluesky? If so, they should agree on who does what: for example the Hacker News team keeps sentiment on HN, and the new Bluesky team does tribes and networks on Bluesky. Otherwise one platform would be analysed twice and the comparison would have only two sources.
 
-### 5.2 Joint COIN question with the Bluesky and Hacker News teams (pending)
+### 5.2 Joint COIN question with the Bluesky and Hacker News teams (planned for the week of 17.12)
 
-This part goes ahead only once the other teams confirm their data covers the same window and events. It is not part of our core plan yet.
+The three teams are already discussing this part and plan to run it together in the week of 17.12. Our input is the daily count of relevant news articles (from 26.11) and, once topics are labelled (03.12), daily theme shares in the shared CSV format.
 
 | | Statement | Main test |
 |---|---|---|

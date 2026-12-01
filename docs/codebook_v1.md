@@ -89,20 +89,20 @@ When a condition is attached, code the direction the actor argues for: "we shoul
 
 Code the **main reason** the actor gives for their stance (one argument per statement). Each category maps to one of the seven BERTopic themes, so H4 can compare statements and themes directly.
 
-| # | Category | Definition | Example from our corpus | Usual stance | BERTopic theme |
+| # | Category | Definition | Example from our corpus | Usually used by | BERTopic theme |
 | --- | --- | --- | --- | --- | --- |
-| A1 | Existential / catastrophic risk | AI could kill, disempower or gravely harm humanity | Krueger: "a smarter, more competitive species than you … might cause your extinction" (Mother Jones, 23 Aug) | pro | existential risk |
-| A2 | Loss of control & security | AI acting outside human control: escapes, hacking, deception (incl. the Hugging Face incident) | Parikh (METR): models "trying to circumvent constraints and act deceptively" (TechCrunch, 27 Jul) | pro | security & hacking |
-| A3 | Safety not ready yet | Alignment, testing or institutions lag behind capabilities and need time | Anthropic: an option to "slow or temporarily pause" so alignment research can "keep up" (5 Jun) | pro | existential risk |
-| A4 | Current harms & rights | Harms happening now: deepfakes, bias, privacy, children, misinformation | Gould (UK minister): banning deepfakes and child-abuse imagery tools (GB News, 14 Sep) | neutral | ethics & rights |
-| A5 | Accountability & public control | Companies cannot self-govern; the public or elected bodies must decide | Whitmer: regulation that "protects the public … the companies just can't do that themselves" (CNBC, 18 Sep) | pro / neutral | ethics & rights |
-| A6 | Economy & jobs | Growth, investment, jobs, competitiveness (or job loss as a reason to slow) | Trump: "the jobs are enormous" from AI plants and data centers (Fox News, 23 Aug) | anti | economy & jobs |
-| A7 | Innovation & benefits | AI brings progress, cures, science; slowing loses the benefits | Thibeau: AI can "redefine our economy and transform the country for the good" (Fox News, 16 Sep) | anti | innovation & progress |
-| A8 | China & geopolitical race | A pause lets rivals (mostly China) win; security dilemma | Scalise: "a race between the United States and China, and America has got to win" (Daily Caller, 15 Sep) | anti | China & geopolitics |
-| A9 | Overblown or unworkable | Risks are hype or fearmongering, or a pause cannot be enforced | Lambert: "Anthropic has overhyped the risks" (Wired, 22 Jul) | anti | existential risk |
-| A10 | Governance design | How to govern: treaties, licensing, testing, thresholds, pause triggers | Warner: "secure testing with government agencies engaged" (Independent, 23 Jul) | neutral | regulation & law |
+| A1 | Existential / catastrophic risk | AI could kill, disempower or gravely harm humanity | Krueger: "a smarter, more competitive species than you … might cause your extinction" (Mother Jones, 23 Aug) | pause side (pro) | existential risk |
+| A2 | Loss of control & security | AI acting outside human control: escapes, hacking, deception (incl. the Hugging Face incident) | Parikh (METR): models "trying to circumvent constraints and act deceptively" (TechCrunch, 27 Jul) | pause side (pro) | security & hacking |
+| A3 | Safety not ready yet | Alignment, testing or institutions lag behind capabilities and need time | Anthropic: an option to "slow or temporarily pause" so alignment research can "keep up" (5 Jun) | pause side (pro) | existential risk |
+| A4 | Current harms & rights | Harms happening now: deepfakes, bias, privacy, children, misinformation | Gould (UK minister): banning deepfakes and child-abuse imagery tools (GB News, 14 Sep) | neutral (no side on a pause) | ethics & rights |
+| A5 | Accountability & public control | Companies cannot self-govern; the public or elected bodies must decide | Whitmer: regulation that "protects the public … the companies just can't do that themselves" (CNBC, 18 Sep) | neutral (no side on a pause) | ethics & rights |
+| A6 | Economy & growth | Economic growth, investment, markets, competitiveness of the AI industry | Trump: "We will not in any way hinder or stifle the Growth of this incredible Industry" (Fox News, 20 Sep) | anti-pause side (anti) | economy |
+| A7 | Innovation & benefits | AI brings progress, cures, science; slowing loses the benefits | Thibeau: AI can "redefine our economy and transform the country for the good" (Fox News, 16 Sep) | anti-pause side (anti) | innovation & progress |
+| A8 | China & geopolitical race | A pause lets rivals (mostly China) win; security dilemma | Scalise: "a race between the United States and China, and America has got to win" (Daily Caller, 15 Sep) | anti-pause side (anti) | China & geopolitics |
+| A9 | Overhyped risks | The risks are exaggerated, hype or fearmongering, so a pause is not needed (also: a pause could never be enforced) | Lambert: "Anthropic has overhyped the risks" (Wired, 22 Jul) | anti-pause side (anti) | existential risk |
+| A10 | Governance design | How to govern: treaties, licensing, testing, thresholds, pause triggers | Warner: "secure testing with government agencies engaged" (Independent, 23 Jul) | neutral (no side on a pause) | regulation & law |
 
-"Usual stance" is a tendency, not a rule: code what the actor actually says. Job loss used as a reason to slow down is A6 with stance pro. Examples are short excerpts from articles in the corpus; the full texts are not in this repository.
+"Usually used by" is a tendency, not a rule, and it is not a stance code: always code the stance the actor actually takes (pro / anti / neutral). "Neutral" means the argument is mostly used by actors who take no side on a pause. Examples are short excerpts from articles in the corpus; the full texts are not in this repository.
 
 ## 7. Hard cases
 
@@ -115,7 +115,7 @@ Code the **main reason** the actor gives for their stance (one argument per stat
 | A speaker reports others' position | Code the speaker's own position only; code the named others only if the article reports their position as fact | "all the big US labs and Bernie Sanders got together to call for a treaty" (NY Post, 17 Sep) → code the speaker if he takes a side; check the article for the labs' own call |
 | Lab safety researcher | Always industry, even if speaking about risk | Hubinger (Anthropic): extinction risk "within the next decade" over 10% (Express, 15 Sep) → industry, neutral, A1 |
 | Report or study with an author organisation | Actor = the organisation that published it | A loss-of-control incident report (Guardian, 29 Aug) → actor = the publishing body |
-| Same actor, several arguments | One statement per distinct argument | An actor citing China and then jobs → two statements (A8, A6) |
+| Same actor, several arguments | One statement per distinct argument | An actor citing China and then economic growth → two statements (A8, A6) |
 
 *Pilot check:* the Guo Jiakun and Hubinger cases are deliberately borderline. If coders disagree on them, the stance rule needs one more sentence.
 
