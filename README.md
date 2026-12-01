@@ -15,10 +15,10 @@ Actors and arguments in English-language news media on pausing, slowing or banni
 |---|---|
 | Media Cloud export, query v3 (UK / US / DE / CN national, English) | 4,989 |
 | After removing duplicates, wire reprints and digests | 3,496 |
-| Full texts within ±7 days of the five key events | 1,083 |
-| Relevant to the debate (LLM filter, validated on 100 gold labels) | 907 |
+| Full texts within ±7 days of the six key events (1,083 for the first five + 121 for the sixth) | 1,204 |
+| Relevant to the debate (LLM filter, validated on 100 gold labels) | 978 (907 + 71) |
 
-Key events: 5 Jun (Anthropic pause mechanism), 21 Jul (Hugging Face incident), 18 Aug (OpenAI training pause), 3 Sep (Ban Artificial Superintelligence Act), 13 Sep ("Pacing the Frontier" slowdown call).
+Key events: 5 Jun (Anthropic pause mechanism), 21 Jul (Hugging Face incident), 18 Aug (OpenAI training pause), 3 Sep (Ban Artificial Superintelligence Act), 13 Sep ("Pacing the Frontier" slowdown call), 19 Nov (Anthropic Nasdaq listing, added 01.12 at Prof. Hacker's request; own export 12–26 Nov in `data/ipo/`).
 
 ## Repository
 
@@ -36,4 +36,4 @@ Full article texts were collected without paywall bypass and with robots.txt res
 
 ## Status (19 Nov 2026)
 
-Relevance filter done (907 articles). Codebook v1 written; pilot coding next. Timeline: [`docs/next_steps.md`](docs/next_steps.md).
+Relevance filter done (978 articles incl. the IPO window). Codebook v1 written; pilot coding next. Timeline: [`docs/next_steps.md`](docs/next_steps.md).

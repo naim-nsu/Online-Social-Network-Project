@@ -1,7 +1,9 @@
-# Team 6 analysis plan (v3.1, updated 2026-11-19)
+# Team 6 analysis plan (v3.2, updated 2026-12-01)
 
 _Who says what, about which themes, and who leads the debate? News media in the AI pause debate, compared with Bluesky and Hacker News (the other two teams)._
 
+
+**Update v3.2 (01.12): sixth event.** Prof. Hacker asked whether the debate changed before and after the Anthropic IPO. 19 Nov (first trading day; priced 18 Nov) is added as a sixth event with the same ±7-day window (12–26 Nov). It has its own export with query v3 (`data/ipo/`): 218 deduplicated stories, 121 full texts, **71 relevant** with the unchanged validated filter. Pure IPO and stock-market stories count as not relevant; only articles about the pause debate around the listing count. The daily counts of all stories still show how much attention the listing got. Totals now: 1,204 window texts, 978 relevant. The window is outside the 1 Jun–26 Oct analysis window and 27 Oct–11 Nov was not exported, so the daily series has a gap there. Event-window tests for 19 Nov follow the same before/after design (event day = "after").
 
 **Update v3.1 (12–19 Nov):**
 

@@ -1,6 +1,6 @@
-# Team 6: step-by-step to-do list (updated 19.11.2026)
+# Team 6: step-by-step to-do list (updated 01.12.2026)
 
-Scope: ±7 days around the five events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep 2026), 1,083 full texts. Paywalled articles excluded.
+Scope: ±7 days around the six events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep, 19 Nov 2026), 1,204 full texts (1,083 + 121 for the IPO window). Paywalled articles excluded.
 
 ✅ = done · 🧑 = team · 🤖 = Claude builds it, the team runs it
 
@@ -23,6 +23,7 @@ Scope: ±7 days around the five events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep 202
 7. 🤖 Daily news CSV in the shared format for the other teams.
 
 ## Thu 03.12 – status meeting 4
+- ✅ Sixth event added (01.12, Prof. Hacker): Anthropic Nasdaq listing, 19 Nov, window 12–26 Nov, own export in `data/ipo/` (218 stories, 121 full texts, 71 relevant with the same validated Sonnet filter). Added to `data/news_daily_counts.csv`. 🤖 Still open: add it to the BERTopic run; draw the ~80 double-coding articles from all six windows.
 8. 🧑 Double-code ~80–120 articles: all four members, split into two pairs (~60 articles per pair, ~10 h per person).
 9. 🤖 Krippendorff's α per variable (target ≥ 0.67); 🧑 resolve disagreements → gold standard. Plan for a second round if α is too low.
 10. 🧑 First BERTopic results: topics labelled and mapped to the seven themes.
