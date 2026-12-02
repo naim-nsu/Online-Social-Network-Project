@@ -93,6 +93,13 @@ def test_relevance_score_and_cutoff():
     assert cut in (2, 3) and table["f1"].max() == 1.0
 
 
+def test_ipo_event_window():
+    import pandas as pd
+    from pipeline import event_windows
+    r = event_windows(pd.Series(["2026-11-11", "2026-11-12", "2026-11-19", "2026-11-26", "2026-11-27"]))
+    assert r["event_windows"].tolist() == ["", "2026-11-19:before", "2026-11-19:after", "2026-11-19:after", ""]
+
+
 def test_event_windows():
     import pandas as pd
     from pipeline import event_windows

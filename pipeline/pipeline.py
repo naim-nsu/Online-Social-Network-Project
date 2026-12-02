@@ -557,7 +557,8 @@ SAMPLE_SIZE = 100
 # Analysis compares 7 days before vs 7 days after each key event (event day = day 0, "after").
 EVENTS = {"2026-06-05": "Anthropic pause mechanism", "2026-07-21": "Hugging Face incident",
           "2026-08-18": "OpenAI training pause", "2026-09-03": "Ban ASI Act",
-          "2026-09-13": "Pacing the Frontier call"}
+          "2026-09-13": "Pacing the Frontier call",
+          "2026-11-19": "Anthropic Nasdaq listing"}  # 6th event, added 01.12 (Prof. Hacker); own export in data/ipo/
 EVENT_DAYS = 7
 
 
@@ -612,7 +613,7 @@ def best_cutoff(scores: pd.Series, labels: pd.Series) -> tuple[int, pd.DataFrame
     return int(table.loc[table["f1"].idxmax(), "cutoff"]), table
 
 
-def run_relevance(out: Path) -> None:
+def run_relevance(out: Path, scores_only: bool = False) -> None:
     arts = pd.read_csv(out / ARTICLES, dtype=str).fillna("")
     arts = arts.join(event_windows(arts["publish_date"]))
     arts = arts[arts["event_windows"] != ""].copy()
@@ -626,6 +627,9 @@ def run_relevance(out: Path) -> None:
           + ", ".join(f"{k}: {v}" for k, v in
                       pd.cut(arts["relevance_score"], [-1, 0, 2, 5, 10, 10**6],
                              labels=["0", "1-2", "3-5", "6-10", ">10"]).value_counts(sort=False).items()))
+    if scores_only:  # e.g. the IPO export: relevance is decided by the validated LLM filter, no new labelling
+        print(f"  -> {out / RELEVANCE_SCORES}. Next: python llm_relevance.py run --model sonnet --out {out}")
+        return
 
     sample_path = out / RELEVANCE_SAMPLE
     if not sample_path.exists():
@@ -677,6 +681,8 @@ def main() -> None:
                     help="stop after this many batches of 50 (default: all)")
     ap.add_argument("--pause", type=float, default=5.0,
                     help="seconds to wait between batches (default 5)")
+    ap.add_argument("--scores-only", action="store_true",
+                    help="relevance step: only write the event-window table, no labelling sheet")
     ap.add_argument("--pdf", action="store_true",
                     help="also save each full article as a PDF (needs playwright)")
     args = ap.parse_args()
@@ -693,7 +699,7 @@ def main() -> None:
     if args.step in ("report", "all"):
         run_report(args.out)
     if args.step == "relevance":
-        run_relevance(args.out)
+        run_relevance(args.out, args.scores_only)
 
 
 if __name__ == "__main__":

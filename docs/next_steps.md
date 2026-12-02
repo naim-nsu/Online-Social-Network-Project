@@ -1,6 +1,6 @@
-# Team 6: step-by-step to-do list (updated 19.11.2026)
+# Team 6: step-by-step to-do list (updated 01.12.2026)
 
-Scope: ±7 days around the five events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep 2026), 1,083 full texts. Paywalled articles excluded.
+Scope: ±7 days around the six events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep, 19 Nov 2026), 1,204 full texts (1,083 + 121 for the IPO window). Paywalled articles excluded.
 
 ✅ = done · 🧑 = team · 🤖 = Claude builds it, the team runs it
 
@@ -18,29 +18,32 @@ Scope: ±7 days around the five events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep 202
 4. ✅ Slides for status meeting 3 (relevance check, LLM filter, September design, codebook v1, timeline).
 
 ## By 26.11 – pilot week
-5. 🧑 Two coders code the same 10 articles with codebook v1. 🤖 Agreement script, 🧑 fix unclear rules → codebook v2.
+5. ✅ Pilot (01.12): Naim and Adnan coded the same 10 articles (52 statements) with v1. Actor type kappa 0.81; stance 0.55 and argument 0.33 below target → ✅ codebook v2 (`docs/codebook_v2.md`): stance per actor per article, A0 "no argument", reason-first decision order, sharper A2/A3, A4, A5/A10.
 6. 🤖 BERTopic script on paragraphs; 🧑 first run (independent of the coding).
 7. 🤖 Daily news CSV in the shared format for the other teams.
 
 ## Thu 03.12 – status meeting 4
-8. 🧑 Double-code ~80–120 articles: all four members, split into two pairs (~60 articles per pair, ~10 h per person).
-9. 🤖 Krippendorff's α per variable (target ≥ 0.67); 🧑 resolve disagreements → gold standard. Plan for a second round if α is too low.
-10. 🧑 First BERTopic results: topics labelled and mapped to the seven themes.
-11. 🧑 **Go / no-go for the joint lead/lag analysis (C1a–C1c).** If the other teams have not confirmed coverage of our window and events by now, move it to "future work".
+- ✅ Pilot reconciliation (01.12): all 41 disagreements resolved with the v2 codes → codebook v2 final. Team is now three coders (Naim, Adnan, Abid).
+8. 🤖 Reliability set: 10 fresh articles (D01–D10, 64 statements), `data/coding/coding_rel1_<coder>.xlsx`. 🧑 All three code it independently with v2. 🤖 `pipeline/compare_rel.py` → Krippendorff's α (fallback if argument α < 0.67: codebook v2, section 8).
+- ✅ Sixth event window (Anthropic Nasdaq listing, 19 Nov): export 12–26 Nov through the pipeline in `data/ipo/` → 218 stories, 121 full texts, **71 relevant** (48 before, 23 after); daily counts extended to 26 Nov.
+9. 🤖 ✅ Sample of 80 articles across all six windows (`data/08_coding_sample.csv`) and pair sheets `data/coding/coding_pair{1,2,3}_<coder>.xlsx`. 🧑 Double coding in rotating pairs (pair 1 Naim + Adnan, pair 2 Adnan + Abid, pair 3 Naim + Abid; 26–27 articles each; coders find the statements themselves). 🧑 Resolve disagreements → gold standard (~90 articles).
+10. ✅ First BERTopic results: 23 topics labelled, side-marked and mapped to the themes (`07_topic_labels.csv`). Listing-window paragraphs assigned to the same topics with a classifier (`assign_new_topics.py`, 72% agreement with BERTopic in 5-fold CV). No topic maps to **economy** → open point.
+11. ✅ Daily theme counts in `news_daily_counts.csv` (`daily_themes.py`): relevant articles per day with ≥1 paragraph in each theme; per-article themes in `07_article_themes.csv`.
 
 ## Thu 17.12 – status meeting 5
 12. 🤖 LLM statement extraction (Anthropic, JSON schema); 🧑 run on all relevant articles.
 13. 🤖 Validation against the gold standard (F1 / accuracy per variable).
 14. 🤖 Actor alias table and network build (networkx → Gephi).
+15. 🧑🤖 **Joint COIN analysis with the Hacker News and Bluesky teams** (week of 17.12, already being discussed): compare who reacts first to each event (C1a–C1c).
 
 ## Christmas break (18.12 – 06.01)
-15. 🧑 Write the paper sections that need no results: Introduction, Related work, Hypotheses, Method (incl. query refinement and outlet coverage).
+16. 🧑 Write the paper sections that need no results: Introduction, Related work, Hypotheses, Method (incl. query refinement and outlet coverage).
 
 ## Thu 07.01 – status meeting 6
-16. 🤖 Analysis notebook. 🧑 Show H1–H3 complete (chi-square, themes before vs after events) and first H4 / H5 numbers (divergence, coalitions).
+17. 🤖 Analysis notebook. 🧑 Show H1–H3 complete (chi-square, themes before vs after events) and first H4 / H5 numbers (divergence, coalitions).
 
 ## Thu 28.01.2027 – final presentation (14:00–16:00, online)
-17. 🧑 Finish H4 / H5, Gephi figures, 15–20 slides (10–12 min + 3 min Q&A).
+18. 🧑 Finish H4 / H5, Gephi figures, 15–20 slides (10–12 min + 3 min Q&A).
 
 ## Fri 12.02.2027 – final paper
-18. 🧑 Results, Discussion, Weaknesses & future work; code and results attached. Confirm the exact deadline with the instructors (the site says "two weeks after", 12.02 is 15 days).
+19. 🧑 Results, Discussion, Weaknesses & future work; code and results attached. Confirm the exact deadline with the instructors (the site says "two weeks after", 12.02 is 15 days).

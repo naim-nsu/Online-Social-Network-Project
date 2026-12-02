@@ -57,6 +57,18 @@ python llm_relevance.py run --model sonnet --out ../data        # all 1,083 arti
 ```
 Accept a model only if kappa ≥ 0.6 and recall ≥ 0.9 on the gold labels. Result on 18.11.2026: Haiku failed (kappa 0.54), **Sonnet passed** (kappa 0.69, recall 0.96) and labelled 907 of 1,083 articles relevant. Finished articles are cached per model, so an interrupted run (e.g. no API credit left) continues where it stopped.
 
+## Sixth event: Anthropic Nasdaq listing (19 Nov 2026, window 12–26 Nov)
+Own Media Cloud export (same query v3, same four collections, English, **12 Nov – 26 Nov 2026**), processed in its own folder `data/ipo/` so the main corpus stays untouched:
+```
+python pipeline.py dedupe   --input <ipo export zip> --out ../data/ipo
+python pipeline.py check    --out ../data/ipo
+python pipeline.py download --out ../data/ipo
+python pipeline.py report   --out ../data/ipo
+python pipeline.py relevance --scores-only --out ../data/ipo     # event-window table, no new labelling sheet
+python llm_relevance.py run --model sonnet --out ../data/ipo     # same validated filter as the main corpus
+```
+The relevance prompt is the validated one and is not changed: pure IPO / stock coverage counts as not relevant, articles about the pause debate around the listing count as relevant. `data/ipo/06_relevant_articles.csv` is merged with the main corpus in the analysis.
+
 ## Rules built in
 - robots.txt is respected; disallowed links are not fetched.
 - At most 1 request per second per website (8 websites in parallel).

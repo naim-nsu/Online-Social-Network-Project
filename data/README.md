@@ -1,6 +1,6 @@
 # Data (metadata only)
 
-Media Cloud query v3, collections UK / US / DE / CN national, English, 1 Jan to 26 Oct 2026. Text analyses use the ±7-day windows around the five key events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep 2026).
+Media Cloud query v3, collections UK / US / DE / CN national, English, 1 Jan to 26 Oct 2026. Text analyses use the ±7-day windows around the six key events (5 Jun, 21 Jul, 18 Aug, 3 Sep, 13 Sep, 19 Nov 2026). The sixth event (Anthropic Nasdaq listing) has its own Media Cloud export (12–26 Nov 2026) in `data/ipo/`, with the same files as above (218 deduped stories, 121 full texts, 71 relevant). `news_daily_counts.csv` covers 1 Jun–26 Oct and 12–26 Nov; 27 Oct–11 Nov was not exported.
 
 | File | What it holds |
 |---|---|
