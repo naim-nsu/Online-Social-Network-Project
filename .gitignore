@@ -8,6 +8,13 @@
 **/05_relevance_labels/
 **/coding_*.xlsx
 **/pilot_disagreements.xlsx
+# Coding results with article snippets (gold standard, LLM extraction)
+**/*_resolution*.xlsx
+**/one_coder_statements_review.xlsx
+**/gold_standard_to_resolve.xlsx
+**/09_gold_standard.csv
+**/10_llm_statements_*.csv
+**/10_extraction_validation_*.xlsx
 **/pdf/
 # Secrets and local files
 .env

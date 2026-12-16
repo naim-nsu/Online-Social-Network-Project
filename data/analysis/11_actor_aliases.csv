@@ -1,0 +1,926 @@
+raw,canonical,n_statements
+Dario Amodei,Dario Amodei,573
+Donald Trump,Donald Trump,421
+Sam Altman,Sam Altman,409
+OpenAI,OpenAI,343
+Jacob Coxon,Jacob Coxon,259
+Elon Musk,Elon Musk,249
+Bernie Sanders,Bernie Sanders,190
+Anthropic,Anthropic,172
+Jensen Huang,Jensen Huang,93
+Evan Hubinger,Evan Hubinger,90
+Mike Johnson,Mike Johnson,89
+David Sacks,David Sacks,68
+Greg Casar,Greg Casar,63
+Mark Zuckerberg,Mark Zuckerberg,57
+Demis Hassabis,Demis Hassabis,50
+Barack Obama,Barack Obama,50
+Jakub Pachocki,Jakub Pachocki,44
+Ted Lieu,Ted Lieu,35
+Clément Delangue,Clément Delangue,19
+Clement Delangue,Clément Delangue,14
+Alex Sobel,Alex Sobel,29
+Rob Bonta,Rob Bonta,29
+Jack Clark,Jack Clark,28
+Scott Bessent,Scott Bessent,27
+Mustafa Suleyman,Mustafa Suleyman,27
+Hugging Face,Hugging Face,27
+Ted Cruz,Ted Cruz,25
+Satya Nadella,Satya Nadella,24
+Geoffrey Hinton,Geoffrey Hinton,23
+Lori Trahan,Lori Trahan,23
+Nathaniel Moran,Nathaniel Moran,22
+Chris Lehane,Chris Lehane,22
+Gavin Newsom,Gavin Newsom,21
+Josh Hawley,Josh Hawley,21
+Steve Bannon,Steve Bannon,21
+Yoshua Bengio,Yoshua Bengio,21
+JD Vance,JD Vance,20
+Daniel Kokotajlo,Daniel Kokotajlo,20
+Greg Brockman,Greg Brockman,19
+Jay Obernolte,Jay Obernolte,18
+Abdul El-Sayed,Abdul El-Sayed,18
+Xi Jinping,Xi Jinping,18
+John Kennedy,John Kennedy,16
+Guo Jiakun,Guo Jiakun,16
+Bill Gates,Bill Gates,16
+Kamala Harris,Kamala Harris,16
+Mark Warner,Mark Warner,16
+Max Tegmark,Max Tegmark,15
+Trump administration,Trump administration,15
+Microsoft,Microsoft,15
+Ajeya Cotra,Ajeya Cotra,15
+Trump,Donald Trump,14
+Nvidia,Nvidia,14
+Thomas Wolf,Thomas Wolf,14
+Stuart Russell,Stuart Russell,13
+Townhall,Townhall,13
+Zohran Mamdani,Zohran Mamdani,13
+Joint Committee on Human Rights,Joint Committee on Human Rights,12
+Ruben Gallego,Ruben Gallego,12
+Aidan Gomez,Aidan Gomez,12
+Samuel Marks,Samuel Marks,12
+António Guterres,António Guterres,10
+Antonio Guterres,António Guterres,2
+Josh Shapiro,Josh Shapiro,11
+Dean Ball,Dean Ball,11
+Patriot Post,Patriot Post,11
+Chen Yixin,Chen Yixin,11
+Hakeem Jeffries,Hakeem Jeffries,11
+Nate Soares,Nate Soares,11
+Sydney Von Arx,Sydney Von Arx,9
+Sydney von Arx,Sydney Von Arx,2
+Darren Jones,Darren Jones,10
+John Thune,John Thune,10
+Richard Blumenthal,Richard Blumenthal,10
+Lance Ulanoff,Lance Ulanoff,10
+Hot Air,Hot Air,10
+Anna Paulina Luna,Anna Paulina Luna,10
+Gary Marcus,Gary Marcus,10
+Volker Türk,Volker Türk,10
+Helen Toner,Helen Toner,10
+Amy Kremer,Amy Kremer,9
+Google,Google,9
+Emil Michael,Emil Michael,9
+Andrew Bailey,Andrew Bailey,9
+Paul Christiano,Paul Christiano,9
+UK government,UK government,6
+UK Government,UK government,3
+Sarah Heck,Sarah Heck,8
+Jonathan Kanter,Jonathan Kanter,8
+Anthony Aguirre,Anthony Aguirre,8
+Bilal Chughtai,Bilal Chughtai,8
+PJ Media,PJ Media,8
+Jonathan Reynolds,Jonathan Reynolds,8
+Michael Burry,Michael Burry,8
+Brendan Steinhauser,Brendan Steinhauser,8
+Clem Delangue,Clem Delangue,8
+White House,White House,7
+The White House,White House,1
+Josh Gottheimer,Josh Gottheimer,7
+Charles Camosy,Charles Camosy,7
+Connor Leahy,Connor Leahy,7
+Brian Barrett,Brian Barrett,7
+Michael Kratsios,Michael Kratsios,7
+Daniel Selsam,Daniel Selsam,7
+Breitbart Business Digest,Breitbart Business Digest,7
+Global Times,Global Times,7
+Marius Hobbhahn,Marius Hobbhahn,7
+Alex Mallen,Alex Mallen,7
+The Guardian editorial board,The Guardian editorial board,4
+Guardian editorial board,The Guardian editorial board,3
+Will Lawrence,Will Lawrence,6
+Steve Scalise,Steve Scalise,6
+Geoffrey Irving,Geoffrey Irving,6
+Louise Haigh,Louise Haigh,6
+Chris Murphy,Chris Murphy,6
+King Charles,King Charles,6
+Margaret O'Mara,Margaret O'Mara,6
+King Charles III,King Charles III,6
+Chinese Foreign Ministry,Chinese Foreign Ministry,6
+Katie Moussouris,Katie Moussouris,6
+Chip Roy,Chip Roy,6
+Amy Klobuchar,Amy Klobuchar,6
+George Kurtz,George Kurtz,6
+Greg Abbott,Greg Abbott,6
+Ryan Greenblatt,Ryan Greenblatt,6
+Gina Hinojosa,Gina Hinojosa,6
+Gina Neff,Gina Neff,6
+Miriam Vogel,Miriam Vogel,6
+Chamath Palihapitiya,Chamath Palihapitiya,5
+Spencer Cox,Spencer Cox,5
+Kyle Chan,Kyle Chan,5
+Mike Lawler,Mike Lawler,5
+Joe Rogan,Joe Rogan,5
+Timnit Gebru,Timnit Gebru,5
+Allum Bokhari,Allum Bokhari,5
+Zoë Schiffer,Zoë Schiffer,5
+Pull The Plug,Pull The Plug,5
+New York Post editorial board,New York Post editorial board,5
+Alexandru Voica,Alexandru Voica,5
+Xiang Ligang,Xiang Ligang,5
+Don Beyer,Don Beyer,5
+Joe Benton,Joe Benton,5
+Future of Life Institute,Future of Life Institute,5
+Amodei,Dario Amodei,5
+Tristan Watkins,Tristan Watkins,5
+PJ Media columnist,PJ Media columnist,5
+Greg Jensen,Greg Jensen,5
+Miranda Bogen,Miranda Bogen,5
+Mackenzie Arnold,Mackenzie Arnold,5
+Steve Marshall,Steve Marshall,5
+Wynd Kaufmyn,Wynd Kaufmyn,5
+Drew Pusateri,Drew Pusateri,5
+Jon Hartley,Jon Hartley,5
+Mrinank Sharma,Mrinank Sharma,4
+Nancy Mace,Nancy Mace,4
+Tom Barrett,Tom Barrett,4
+Elizabeth Warren,Elizabeth Warren,4
+Amba Kak,Amba Kak,4
+Heather Adkins,Heather Adkins,4
+Irregular,Irregular,4
+Alex Bores,Alex Bores,4
+Marina Favaro,Marina Favaro,4
+Pope Leo XIV,Pope Leo XIV,4
+Abigail Bradshaw,Abigail Bradshaw,4
+Google DeepMind,Google DeepMind,4
+Alexandria Ocasio-Cortez,Alexandria Ocasio-Cortez,4
+Chi Onwurah,Chi Onwurah,4
+Tom Duff Gordon,Tom Duff Gordon,4
+Tim Burchett,Tim Burchett,4
+METR,METR,4
+Lian Jye Su,Lian Jye Su,4
+Jim Cramer,Jim Cramer,4
+Brad Gerstner,Brad Gerstner,4
+Will Thibeau,Will Thibeau,4
+Dan Jones,Dan Jones,4
+Marc Benioff,Marc Benioff,4
+Meta,Meta,4
+Shakeel Hashim,Shakeel Hashim,4
+Ro Khanna,Ro Khanna,4
+Alvaro Bedoya,Alvaro Bedoya,4
+Chuck Schumer,Chuck Schumer,4
+Randi Weingarten,Randi Weingarten,4
+Lina Khan,Lina Khan,4
+Kristin Lowery,Kristin Lowery,4
+Dame Chi Onwurah,Dame Chi Onwurah,4
+Former Google DeepMind employee (op-ed author),Former Google DeepMind employee (op-ed author),4
+David Krueger,David Krueger,4
+Josh Engels,Josh Engels,4
+Helmut Leitner,Helmut Leitner,4
+Jasmine Wang,Jasmine Wang,4
+Kathy Hochul,Kathy Hochul,4
+Garrison Lovely,Garrison Lovely,4
+Sam Raus,Sam Raus,4
+Andrea Miotti,Andrea Miotti,4
+Jacob Steinhardt,Jacob Steinhardt,4
+Lukasz Olejnik,Lukasz Olejnik,4
+Alan Woodward,Alan Woodward,4
+UK AI Security Institute,UK AI Security Institute,4
+Chris Talgo,Chris Talgo,4
+Joel Thayer,Joel Thayer,4
+Susie Wiles,Susie Wiles,3
+NY Post columnist,NY Post columnist,3
+Wynton Hall,Wynton Hall,3
+Rand Paul,Rand Paul,3
+Andrew Yang,Andrew Yang,3
+Noam Brown,Noam Brown,3
+Mark Kelly,Mark Kelly,3
+Politico poll,Politico poll,3
+Devan Patel,Devan Patel,3
+Jeff Bleich,Jeff Bleich,3
+Liam Byrne,Liam Byrne,3
+Rick Scott,Rick Scott,3
+Matt Fredrikson,Matt Fredrikson,3
+Conrad Stosz,Conrad Stosz,3
+Leah Feiger,Leah Feiger,3
+AI Security Institute,UK AI Security Institute,3
+Sayash Kapoor,Sayash Kapoor,3
+Alex Karp,Alex Karp,3
+Patriot Post editorial board,Patriot Post editorial board,3
+Bernie Moreno,Bernie Moreno,3
+Vishal Misra,Vishal Misra,3
+Emily Bender,Emily Bender,3
+PauseAI,PauseAI,3
+HotAir,HotAir,3
+Simon Willison,Simon Willison,3
+China's Foreign Ministry,Chinese Foreign Ministry,3
+KISA,KISA,3
+Maria Cantwell,Maria Cantwell,3
+ControlAI,ControlAI,3
+Kevin Hassett,Kevin Hassett,3
+Byron Donalds,Byron Donalds,3
+Ravi Kumar S,Ravi Kumar S,3
+Janet Kelly,Janet Kelly,3
+Marcus Williams,Marcus Williams,3
+Bill Foster,Bill Foster,3
+Hugh Hewitt,Hugh Hewitt,3
+Shamann Walton,Shamann Walton,3
+Daniel Castro,Daniel Castro,3
+Brad Smith,Brad Smith,3
+Hock Tan,Hock Tan,3
+Oleksandr Yaremchuk,Oleksandr Yaremchuk,3
+Waseem Ahmed,Waseem Ahmed,3
+Donald McFarlane,Donald McFarlane,3
+Melanie Mitchell,Melanie Mitchell,3
+Downing Street,Downing Street,3
+Sam Liccardo,Sam Liccardo,3
+Jim Reid,Jim Reid,3
+Jason Miciak,Jason Miciak,3
+Angela Rayner,Angela Rayner,3
+Tom Tugendhat,Tom Tugendhat,3
+Anthony,Anthony,3
+Liu Shaoshan,Liu Shaoshan,3
+Rishi Sunak,Rishi Sunak,3
+Control AI,Control AI,3
+The Independent,The Independent,3
+Anna Wang,Anna Wang,3
+Luca Luceri,Luca Luceri,3
+Chris Van Hollen,Chris Van Hollen,3
+Will Knight,Will Knight,3
+Shama Hyder,Shama Hyder,3
+Stephan Llerena,Stephan Llerena,3
+Stacy Garrity,Stacy Garrity,3
+Micah Lasher,Micah Lasher,3
+Chris McGuire,Chris McGuire,3
+Nathan Calvin,Nathan Calvin,3
+Kelly Clancy,Kelly Clancy,3
+Alexander Hurst,Alexander Hurst,3
+Tommy Shaffer-Shane,Tommy Shaffer-Shane,3
+Loss of Control Observatory,Loss of Control Observatory,3
+John Fetterman,John Fetterman,3
+Steven Adler,Steven Adler,3
+Miles Brundage,Miles Brundage,3
+Fox News editorial board,Fox News editorial board,3
+Open Secure AI Alliance,Open Secure AI Alliance,3
+Nathan Lambert,Nathan Lambert,3
+Abdullahi Arabo,Abdullahi Arabo,3
+Bruce Schneier,Bruce Schneier,3
+Jeffrey Ladish,Jeffrey Ladish,3
+open-weight letter signatories,open-weight letter signatories,3
+Neil Lawrence,Neil Lawrence,3
+Alex Murray,Alex Murray,3
+Dave Eagle,Dave Eagle,3
+Xinhua,Xinhua,3
+Alexandr Wang,Alexandr Wang,3
+Alliance for Secure AI,Alliance for Secure AI,3
+Cory Booker,Cory Booker,2
+George Chen,George Chen,2
+Isabel Sunderland,Isabel Sunderland,2
+Musk,Elon Musk,2
+Tim Sheehy,Tim Sheehy,2
+Innovation Council,Innovation Council,2
+Nick Rowley,Nick Rowley,2
+Ron DeSantis,Ron DeSantis,2
+Jerry Gamblin,Jerry Gamblin,2
+Dan Selsam,Dan Selsam,2
+Mark Nitzberg,Mark Nitzberg,2
+Dylan Baker,Dylan Baker,2
+France,France,2
+Pope Leo,Pope Leo,2
+Melanie McDonagh,Melanie McDonagh,2
+Jon Ossoff,Jon Ossoff,2
+CBS News/YouGov poll,CBS News/YouGov poll,2
+Robert Reeg,Robert Reeg,2
+Philip Vallone,Philip Vallone,2
+Tyler Whitmer,Tyler Whitmer,2
+Greg Linares,Greg Linares,2
+Andrew Hastie,Andrew Hastie,2
+David Horsey,David Horsey,2
+Raymond Douglas,Raymond Douglas,2
+Alan Dang,Alan Dang,2
+Alexander McCoy,Alexander McCoy,2
+Steven Levy,Steven Levy,2
+Kanishka Narayan,Kanishka Narayan,2
+Hacktron,Hacktron,2
+James Lewis,James Lewis,2
+Andy Bochman,Andy Bochman,2
+Jason Healey,Jason Healey,2
+Hunter Glenn,Hunter Glenn,2
+Liu Dian,Liu Dian,2
+Todd Blanche,Todd Blanche,2
+Melanie Sisson,Melanie Sisson,2
+Sean Cairncross,Sean Cairncross,2
+Andy Burnham,Andy Burnham,2
+Al Gore,Al Gore,2
+Kai Chen,Kai Chen,2
+Aisha Down,Aisha Down,2
+Julie Andersen Hill,Julie Andersen Hill,2
+Deborah Raji,Deborah Raji,2
+Leia Wang,Leia Wang,2
+Kwan Yee Ng,Kwan Yee Ng,2
+China's government,China's government,2
+Ma Jihua,Ma Jihua,2
+Charles Schumer,Charles Schumer,2
+Field CISO at Optiv,Field CISO at Optiv,2
+Ursula von der Leyen,Ursula von der Leyen,2
+Alex Lu,Alex Lu,2
+Altman,Sam Altman,2
+Zahra Timsah,Zahra Timsah,2
+Thom Tillis,Thom Tillis,2
+Sayer Ji,Sayer Ji,2
+Sandeep Johri,Sandeep Johri,2
+Mark Suzman,Mark Suzman,2
+Garry Tan,Garry Tan,2
+Paul Nowak,Paul Nowak,2
+Lionel Levine,Lionel Levine,2
+Pete Buttigieg,Pete Buttigieg,2
+Yann LeCun,Yann LeCun,2
+China,Cyberspace Administration of China,2
+Glenn Fogel,Glenn Fogel,2
+Doreen Bogdan-Martin,Doreen Bogdan-Martin,2
+Geoffrea Morris,Geoffrea Morris,2
+Dion-Jay Brookter,Dion-Jay Brookter,2
+Aden Hizkias,Aden Hizkias,2
+Elizabeth Laird,Elizabeth Laird,2
+Hot Air columnist,Hot Air columnist,2
+Bill Kristol,Bill Kristol,2
+Bill Gurley,Bill Gurley,2
+Heath Mullins,Heath Mullins,2
+Bri Frost,Bri Frost,2
+Denis Calderone,Denis Calderone,2
+Evan Greer,Evan Greer,2
+Pete Pachal,Pete Pachal,2
+Charu Chanana,Charu Chanana,2
+Global Times editorial board,Global Times editorial board,2
+Andrew Charlton,Andrew Charlton,2
+Oliver Yonchev,Oliver Yonchev,2
+Eli David,Eli David,2
+Lizzi C. Lee,Lizzi C. Lee,2
+China's Commerce Ministry,China's Commerce Ministry,2
+"FBI, NSA and CISA","FBI, NSA and CISA",2
+Ben Barringer,Ben Barringer,2
+Craig Smith,Craig Smith,2
+xAI,xAI,2
+Russ Mould,Russ Mould,2
+Chris Beauchamp,Chris Beauchamp,2
+Colin Shea-Blymyer,Colin Shea-Blymyer,2
+Gene Munster,Gene Munster,2
+Martin Rees,Martin Rees,2
+Aidan McLaughlin,Aidan McLaughlin,2
+Roman Yampolskiy,Roman Yampolskiy,2
+Ryan Horst,Ryan Horst,2
+Parker Thayer,Parker Thayer,2
+Drake Thomas,Drake Thomas,2
+Cal Newport,Cal Newport,2
+Dwarkesh Patel,Dwarkesh Patel,2
+Justin Cappos,Justin Cappos,2
+JB Pritzker,JB Pritzker,2
+Washington Post editorial board,Washington Post editorial board,2
+Zoë Hitzig,Zoë Hitzig,2
+Gillian Hadfield,Gillian Hadfield,2
+John Ratcliffe,John Ratcliffe,2
+Sheryl Crow,Sheryl Crow,2
+Tristan Rader,Tristan Rader,2
+Guidelight AI Standards,Guidelight AI Standards,2
+Even Hubinger,Evan Hubinger,2
+Andrzej Porębski,Andrzej Porębski,2
+Nicol Turner Lee,Nicol Turner Lee,2
+Ashley Knowles,Ashley Knowles,2
+Robert Trager,Robert Trager,2
+Maurice Chiodo,Maurice Chiodo,2
+Ty Dragoo,Ty Dragoo,2
+Tomek Korbak,Tomek Korbak,2
+Dean W. Ball,Dean Ball,2
+New York City Department of Education,New York City Department of Education,2
+Tal Kollender,Tal Kollender,2
+Eric Wallace,Eric Wallace,2
+Shane Caldwell,Shane Caldwell,2
+Roon,Roon,2
+Chris Johnson,Chris Johnson,2
+Tyler Moore,Tyler Moore,2
+Advanced Micro Devices,Advanced Micro Devices,2
+Ian Reynolds,Ian Reynolds,2
+Angel Viña,Angel Viña,2
+Mia Glaese,Mia Glaese,2
+Nate Evans,Nate Evans,2
+Art Gilliland,Art Gilliland,2
+Timothy Garton Ash,Timothy Garton Ash,2
+Jen Easterly,Jen Easterly,2
+Jared Kaplan,Jared Kaplan,2
+Z.ai,Z.ai,2
+CSIRO,CSIRO,2
+Paul Bouchaud,Paul Bouchaud,2
+Little Tech Association,Little Tech Association,2
+Jake Moore,Jake Moore,2
+Max Rangeley,Max Rangeley,2
+Nicholas Fairfax,Nicholas Fairfax,2
+Heidy Khlaaf,Heidy Khlaaf,2
+Mistral,Mistral,2
+Marina Hyde,Marina Hyde,2
+Karolis Arbaciauskas,Karolis Arbaciauskas,2
+Kurt Knutsson,Kurt Knutsson,2
+Marco Rubio,Marco Rubio,2
+Travis Lelle,Travis Lelle,2
+Lucas Atkins,Lucas Atkins,2
+Matt Suiche,Matt Suiche,2
+Micah Carroll,Micah Carroll,2
+Tom Cotton,Tom Cotton,2
+Kevin O'Leary,Kevin O'Leary,2
+Ryan Hughes,Ryan Hughes,2
+Nicolas Papernot,Nicolas Papernot,2
+Stephen Cox,Stephen Cox,2
+Brian Contos,Brian Contos,2
+Ciaran Martin,Ciaran Martin,2
+California Department of Justice,California Department of Justice,2
+Melanie D'Arrigo,Melanie D'Arrigo,2
+Neera Tanden,Neera Tanden,2
+The Tennessee Holler,The Tennessee Holler,2
+Colin McGlynn,Colin McGlynn,2
+Giovanni Rocco,Giovanni Rocco,2
+"Unnamed Zscaler author (Head of CISO International, EMEA and APJ)","Unnamed Zscaler author (Head of CISO International, EMEA and APJ)",2
+Naresh Raheja,Naresh Raheja,2
+Jerome Ravetz,Jerome Ravetz,2
+Nick Maduros,Nick Maduros,2
+California Government Operations Agency,California Government Operations Agency,2
+Arthur Mensch,Arthur Mensch,2
+California,California,2
+Alex Salazar,Alex Salazar,2
+Paul Cristiano,Paul Cristiano,2
+Antonio Costa,Antonio Costa,2
+"Irreplaceable Education Fund, Public Citizen, Heat Initiative and Alliance for Secure AI","Irreplaceable Education Fund, Public Citizen, Heat Initiative and Alliance for Secure AI",2
+Sacha Haworth,Sacha Haworth,1
+Jonathan Coxon,Jonathan Coxon,1
+Tim Kaine,Tim Kaine,1
+Martin Heinrich,Martin Heinrich,1
+Dennis Hassabis,Dennis Hassabis,1
+Andrew Ferguson,Andrew Ferguson,1
+Evan Swarztrauber,Evan Swarztrauber,1
+Steve Eisman,Steve Eisman,1
+Gallup,Gallup,1
+James Uthmeier,James Uthmeier,1
+National Cyber Security Center,National Cyber Security Center,1
+Jack Cable,Jack Cable,1
+Akhil Verghese,Akhil Verghese,1
+Abhi Kumar,Abhi Kumar,1
+Taivo Pungas,Taivo Pungas,1
+Kenton Thibaut,Kenton Thibaut,1
+TechCrunch columnist,TechCrunch columnist,1
+Nick Warner,Nick Warner,1
+Tim Brown,Tim Brown,1
+Ed Jennings,Ed Jennings,1
+Raj Rajamani,Raj Rajamani,1
+Sabrina Haake,Sabrina Haake,1
+Bannon,Steve Bannon,1
+Bulletin of the Atomic Scientists,Bulletin of the Atomic Scientists,1
+Gummi,Gummi,1
+Mike Rogers,Mike Rogers,1
+Accenture,Accenture,1
+Michael Greaney,Michael Greaney,1
+Peter Puelzl,Peter Puelzl,1
+Paul Bloustein,Paul Bloustein,1
+Phil Serpico,Phil Serpico,1
+Bob Barrett,Bob Barrett,1
+Kevin Esvelt,Kevin Esvelt,1
+Perry Metzger,Perry Metzger,1
+Salvatore Cordileone,Salvatore Cordileone,1
+USCCB,USCCB,1
+Chris Olah,Chris Olah,1
+Brian Burch,Brian Burch,1
+Eric Sammons,Eric Sammons,1
+Luke Burgis,Luke Burgis,1
+Samm Sacks,Samm Sacks,1
+Jack Shanahan,Jack Shanahan,1
+Chris Crozier,Chris Crozier,1
+David Shoebridge,David Shoebridge,1
+Office of AI,Office of AI,1
+Hacktron AI,Hacktron AI,1
+Rayan Krishnan,Rayan Krishnan,1
+Toby Ord,Toby Ord,1
+NYC DSA,NYC DSA,1
+Pragathi Balasubramanian,Pragathi Balasubramanian,1
+Rumman Chowdhury,Rumman Chowdhury,1
+Phil Aroneanu,Phil Aroneanu,1
+Nathan Soares,Nathan Soares,1
+Yvette Cooper,Yvette Cooper,1
+Keir Starmer,Keir Starmer,1
+YouGov,YouGov,1
+James E. Baker,James E. Baker,1
+Paul Rosenzweig,Paul Rosenzweig,1
+Ron Wyden,Ron Wyden,1
+Mohan Pedhapati,Mohan Pedhapati,1
+China Daily,China Daily,1
+Ministry of State Security,Ministry of State Security,1
+Cyberspace Administration of China,Cyberspace Administration of China,1
+Hussein Abbass,Hussein Abbass,1
+Vinh Nguyen,Vinh Nguyen,1
+AI Evaluator Forum,AI Evaluator Forum,1
+NBC News Decision Desk Poll,NBC News Decision Desk Poll,1
+Alvaro Cardenas,Alvaro Cardenas,1
+National Security Agency,National Security Agency,1
+Alexis Ohanian,Alexis Ohanian,1
+Shane Legg,Shane Legg,1
+John Bergmayer,John Bergmayer,1
+David Lawrence,David Lawrence,1
+Roger Alford,Roger Alford,1
+Zhang Xiaorong,Zhang Xiaorong,1
+Wang Peng,Wang Peng,1
+Liang Huaixin,Liang Huaixin,1
+Mao Ning,Mao Ning,1
+Hillary Clinton,Hillary Clinton,1
+National Review,National Review,1
+Eric Xu,Eric Xu,1
+Eric Schmidt,Eric Schmidt,1
+Zilan Qian,Zilan Qian,1
+Tianjiao Jiang,Tianjiao Jiang,1
+Gemini,Gemini,1
+Synthesia,Synthesia,1
+Cohere,Cohere,1
+Dan Selsem,Dan Selsem,1
+Spencer Pratt,Spencer Pratt,1
+Eryk Salvaggio,Eryk Salvaggio,1
+Jean Tirole,Jean Tirole,1
+Eric Posner,Eric Posner,1
+Shapor Naghibzadeh,Shapor Naghibzadeh,1
+Avery Pennarun,Avery Pennarun,1
+Tyler Winklevoss,Tyler Winklevoss,1
+Albert Ziegler,Albert Ziegler,1
+Christina Ho,Christina Ho,1
+Yi Zeng,Yi Zeng,1
+Matt Sheehan,Matt Sheehan,1
+Alex Capri,Alex Capri,1
+Li Yong,Li Yong,1
+Zhou Mi,Zhou Mi,1
+Jonas Wiedermann-Moeller,Jonas Wiedermann-Moeller,1
+Sanders,Bernie Sanders,1
+Sabine Hossenfelder,Sabine Hossenfelder,1
+UK NCSC,UK NCSC,1
+Ed Mills,Ed Mills,1
+United Nations,United Nations,1
+Ray Von,Ray Von,1
+Renjie Guo,Renjie Guo,1
+Sandra Wachter,Sandra Wachter,1
+Elham Tabassi,Elham Tabassi,1
+Nick Reese,Nick Reese,1
+Taylor Budowich,Taylor Budowich,1
+James Proud,James Proud,1
+Sean Duffy,Sean Duffy,1
+Emergence,Emergence,1
+Mark Benioff,Marc Benioff,1
+Ahmed Banafa,Ahmed Banafa,1
+Demetri Salvaggio,Demetri Salvaggio,1
+Madeline Schofield,Madeline Schofield,1
+Izabella Kaminska,Izabella Kaminska,1
+Department of War,Department of War,1
+Jimmy Fallon,Jimmy Fallon,1
+Malo Bourgon,Malo Bourgon,1
+Joseph Miller,Joseph Miller,1
+Tom Wheeler,Tom Wheeler,1
+Jessica Ji,Jessica Ji,1
+Richard Gowan,Richard Gowan,1
+Sharon Graham,Sharon Graham,1
+Pat Dowling,Pat Dowling,1
+Chinese authorities,Chinese authorities,1
+RubyGems,RubyGems,1
+Satya Nitta,Satya Nitta,1
+Niall Curry,Niall Curry,1
+Zhu Qichao,Zhu Qichao,1
+Wu Xinbo,Wu Xinbo,1
+Francesca Giovannini,Francesca Giovannini,1
+David Finkelstein,David Finkelstein,1
+David Santoro,David Santoro,1
+Microsoft AI,Microsoft AI,1
+Rishi Jaluria,Rishi Jaluria,1
+Joe Manchin,Joe Manchin,1
+Peggy Noonan,Peggy Noonan,1
+Tommy Tuberville,Tommy Tuberville,1
+ABF,ABF,1
+Ashley Hinson,Ashley Hinson,1
+Susan Collins,Susan Collins,1
+Annie Jacobsen,Annie Jacobsen,1
+David Bellamy,David Bellamy,1
+Scott Singer,Scott Singer,1
+Paul Triolo,Paul Triolo,1
+Qian Xiao,Qian Xiao,1
+Ashley Judd,Ashley Judd,1
+Joseph Gordon-Levitt,Joseph Gordon-Levitt,1
+Sarah Myers West,Sarah Myers West,1
+Xin Qiang,Xin Qiang,1
+Sadiq Khan,Sadiq Khan,1
+Soma Sara,Soma Sara,1
+Jessica Ringrose,Jessica Ringrose,1
+Everyone's Invited,Everyone's Invited,1
+The Conversation,The Conversation,1
+The New Stack,The New Stack,1
+Josh Golin,Josh Golin,1
+Sarah McBride,Sarah McBride,1
+China Foreign Ministry,Chinese Foreign Ministry,1
+Sir Demis Hassabis,Sir Demis Hassabis,1
+Georgia Gould,Georgia Gould,1
+Alvin Bragg,Alvin Bragg,1
+Karolis Kaciulis,Karolis Kaciulis,1
+John Strand,John Strand,1
+Ryan McCurdy,Ryan McCurdy,1
+Ted Miracco,Ted Miracco,1
+Anthropological Theory,Anthropological Theory,1
+Tristan Harris,Tristan Harris,1
+Deutsche Bank,Deutsche Bank,1
+Ipek Ozkardeskaya,Ipek Ozkardeskaya,1
+Talking Points Memo,Talking Points Memo,1
+George Whitesides,George Whitesides,1
+China Ministry of Foreign Affairs,China Ministry of Foreign Affairs,1
+The Greens,The Greens,1
+Stefano Bellasio,Stefano Bellasio,1
+Kevin Bass,Kevin Bass,1
+Matteo Pellegrini,Matteo Pellegrini,1
+Gregory Kennedy,Gregory Kennedy,1
+Suhas Subramanyam,Suhas Subramanyam,1
+Rahm Emanuel,Rahm Emanuel,1
+David Berlind,David Berlind,1
+Chinese government,Chinese government,1
+Ja Ian Chong,Ja Ian Chong,1
+Theo Bertram,Theo Bertram,1
+Max Kettner,Max Kettner,1
+Kathleen Brooks,Kathleen Brooks,1
+Miranda Devine,Miranda Devine,1
+Q.ANT,Q.ANT,1
+Matt Britzman,Matt Britzman,1
+Anthropic CEO,Anthropic CEO,1
+John Cornyn,John Cornyn,1
+Tomer Weingarten,Tomer Weingarten,1
+Peter Boockvaar,Peter Boockvaar,1
+Wall Street Journal,Wall Street Journal,1
+Center for AI Safety,Center for AI Safety,1
+Gil Luria,Gil Luria,1
+Arun Chandrasekaran,Arun Chandrasekaran,1
+Harrison Rolfes,Harrison Rolfes,1
+Wendy Hall,Wendy Hall,1
+Ben Buchanan,Ben Buchanan,1
+Michael Garcia,Michael Garcia,1
+Nick Anderson,Nick Anderson,1
+Sean O'Kane,Sean O'Kane,1
+Kirsten Korosec,Kirsten Korosec,1
+Xiao Qian,Xiao Qian,1
+The Atlantic,The Atlantic,1
+MOFCOM,MOFCOM,1
+George Arison,George Arison,1
+Casey Mock,Casey Mock,1
+Joni Zhuleku,Joni Zhuleku,1
+Jim Banks,Jim Banks,1
+Henna Virkkunen,Henna Virkkunen,1
+Brad Littlejohn,Brad Littlejohn,1
+Brian Merchant,Brian Merchant,1
+James Griffiths,James Griffiths,1
+Paul Bischoff,Paul Bischoff,1
+Beatrice Fihn,Beatrice Fihn,1
+Alexander Meinke,Alexander Meinke,1
+Nightingale Collective,Nightingale Collective,1
+Tim Sweeney,Tim Sweeney,1
+Bill Ackman,Bill Ackman,1
+Jason Calacanis,Jason Calacanis,1
+Nigel Shadbolt,Nigel Shadbolt,1
+Strategic Foresight Group,Strategic Foresight Group,1
+Caleb Knapp,Caleb Knapp,1
+John Schulman,John Schulman,1
+Scott Wiener,Scott Wiener,1
+Jinyi Ye,Jinyi Ye,1
+Lisa Blunt Rochester,Lisa Blunt Rochester,1
+Patty Murray,Patty Murray,1
+Delia Ramirez,Delia Ramirez,1
+Chris Deluzio,Chris Deluzio,1
+Pramila Jayapal,Pramila Jayapal,1
+Dave Min,Dave Min,1
+Andrew Yoon,Andrew Yoon,1
+Cabinet Office,Cabinet Office,1
+Brian Chesky,Brian Chesky,1
+David Harsanyi,David Harsanyi,1
+Mother Jones,Mother Jones,1
+Alex Hanna,Alex Hanna,1
+Julie Steele,Julie Steele,1
+Maggie Rogers,Maggie Rogers,1
+Jerry McNerney,Jerry McNerney,1
+Rebecca Bauer-Kahan,Rebecca Bauer-Kahan,1
+Patri Friedman,Patri Friedman,1
+Gary Rivlin,Gary Rivlin,1
+Kenneth Payne,Kenneth Payne,1
+Krueger,David Krueger,1
+AFT,AFT,1
+Devin Kim,Devin Kim,1
+AI Futures Project,AI Futures Project,1
+Darrell West,Darrell West,1
+Nick Andersen,Nick Andersen,1
+CISA,"FBI, NSA and CISA",1
+Jess Asato,Jess Asato,1
+Tim Clement-Jones,Tim Clement-Jones,1
+Alexandra Freeman,Alexandra Freeman,1
+Viscount Camrose,Viscount Camrose,1
+UK Cabinet Office,UK Cabinet Office,1
+Mackenzie Arnold and Stephen Llerena,Mackenzie Arnold and Stephen Llerena,1
+Benedict,Benedict,1
+Thomas Regnier,Thomas Regnier,1
+Peter Wallich,Peter Wallich,1
+MIT Technology Review,MIT Technology Review,1
+James Blake,James Blake,1
+Patricia Titus,Patricia Titus,1
+Raghu Nandakumara,Raghu Nandakumara,1
+Jon Husted,Jon Husted,1
+Paris Marx,Paris Marx,1
+Kevin Roose,Kevin Roose,1
+Modal Labs,Modal Labs,1
+Kamar Samuels,Kamar Samuels,1
+AI Moratorium for NYC Schools Coalition,AI Moratorium for NYC Schools Coalition,1
+Lord Tim Clement-Jones,Lord Tim Clement-Jones,1
+AIM Coalition,AIM Coalition,1
+Kaliris Salas,Kaliris Salas,1
+Kyle DeAngelis,Kyle DeAngelis,1
+David Monahan,David Monahan,1
+Edgar Alfonseca,Edgar Alfonseca,1
+Yelani Joseph,Yelani Joseph,1
+Michael Mulgrew,Michael Mulgrew,1
+Edelson PC,Edelson PC,1
+Jason Kwon,Jason Kwon,1
+Yona Shavit,Yona Shavit,1
+Yasir Zahid,Yasir Zahid,1
+Nick Mo,Nick Mo,1
+Jeff Pollard,Jeff Pollard,1
+Carolyn King,Carolyn King,1
+Europe 2031 project,Europe 2031 project,1
+UN panel,UN panel,1
+Vivek Chilukuri,Vivek Chilukuri,1
+Hamish Hobbs,Hamish Hobbs,1
+Christian Catalini,Christian Catalini,1
+Anil Seth,Anil Seth,1
+Umut Bayram,Umut Bayram,1
+David Brauchler,David Brauchler,1
+Katie Nickels,Katie Nickels,1
+Tim Rawlins,Tim Rawlins,1
+Kirk Scirto,Kirk Scirto,1
+L. Louise Lucas,L. Louise Lucas,1
+Garret Graves,Garret Graves,1
+J. Dale Shoemaker,J. Dale Shoemaker,1
+AISI,US AISI,1
+David Rein,David Rein,1
+Seán Ó hÉigeartaigh,Seán Ó hÉigeartaigh,1
+AI Forensics,AI Forensics,1
+METR and Redwood Research,METR and Redwood Research,1
+Pacing the Frontier,Pacing the Frontier,1
+Attorneys General coalition,Attorneys General coalition,1
+Charlie Bullock,Charlie Bullock,1
+Stephen Casper,Stephen Casper,1
+National Cyber Security Centre,National Cyber Security Centre,1
+Chatham House,Chatham House,1
+Andrew Freedman,Andrew Freedman,1
+Amelia Glaese,Amelia Glaese,1
+Guillermo Rauch,Guillermo Rauch,1
+Tom Milton,Tom Milton,1
+Institute for Progress,Institute for Progress,1
+Pete Hegseth,Pete Hegseth,1
+Dwight Ost,Dwight Ost,1
+David Kreuger,David Kreuger,1
+House Democrats,House Democrats,1
+Michael Dalton,Michael Dalton,1
+Boaz Barak,Boaz Barak,1
+Tim O'Brien,Tim O'Brien,1
+Justin Boitano,Justin Boitano,1
+Linux Foundation,Linux Foundation,1
+Sagar Dahatonde,Sagar Dahatonde,1
+Julien Soriano,Julien Soriano,1
+Ric Derbyshire,Ric Derbyshire,1
+Mark Chen,Mark Chen,1
+Glenn S. Gerstell,Glenn S. Gerstell,1
+Yoav Landman,Yoav Landman,1
+Peter Slattery,Peter Slattery,1
+Shengjia Zhao,Shengjia Zhao,1
+Dawn Song,Dawn Song,1
+Leo Gao,Leo Gao,1
+Leonie Oehmig,Leonie Oehmig,1
+Barath Raghavan,Barath Raghavan,1
+Amazon,Amazon,1
+Christian Cawley,Christian Cawley,1
+Zvi Mowshowitz,Zvi Mowshowitz,1
+Redwood Research,Redwood Research,1
+Neev Parikh,Neev Parikh,1
+Lawrence Chan,Lawrence Chan,1
+Amin Karbasi,Amin Karbasi,1
+Sundar Pichai,Sundar Pichai,1
+Marley Smith,Marley Smith,1
+Noah Giansiracusa,Noah Giansiracusa,1
+Yacine Jernite,Yacine Jernite,1
+Peter Wildeford,Peter Wildeford,1
+Zack Korman,Zack Korman,1
+Amjad Masad,Amjad Masad,1
+Dan Schiappa,Dan Schiappa,1
+Kemi Badenoch,Kemi Badenoch,1
+Heloise Dunlop,Heloise Dunlop,1
+Al Carns,Al Carns,1
+Brad Carson,Brad Carson,1
+Peter Tran,Peter Tran,1
+Nad Mirza-Romero,Nad Mirza-Romero,1
+Melissa Ruzzi,Melissa Ruzzi,1
+Chen Jing,Chen Jing,1
+Lin Jian,Lin Jian,1
+Y Combinator,Y Combinator,1
+Bill McDermott,Bill McDermott,1
+John Thickstun,John Thickstun,1
+Hannes Cools,Hannes Cools,1
+Dan Guido,Dan Guido,1
+Marteen Boone,Marteen Boone,1
+Jake Williams,Jake Williams,1
+Daniel Card,Daniel Card,1
+Erik Meijer,Erik Meijer,1
+UK government spokesperson,UK government spokesperson,1
+Nathan Jones,Nathan Jones,1
+Rachel Reeves,Rachel Reeves,1
+Sophos,Sophos,1
+Nathaniel Jones,Nathaniel Jones,1
+Ansgar Dodt,Ansgar Dodt,1
+Bill Conner,Bill Conner,1
+US AISI,US AISI,1
+Jose Ocampo,Jose Ocampo,1
+Deirdre Mulligan,Deirdre Mulligan,1
+Alex Levinson,Alex Levinson,1
+Richard Barnes,Richard Barnes,1
+Davi Ottenheimer,Davi Ottenheimer,1
+Niels Provos,Niels Provos,1
+Rome Declaration,Rome Declaration,1
+Baldassare Reina,Baldassare Reina,1
+Guardrails Alliance,Guardrails Alliance,1
+Logan Graham,Logan Graham,1
+Ronny Chieng,Ronny Chieng,1
+Karen Hao,Karen Hao,1
+Brookings Institution,Brookings Institution,1
+Michael Vardon,Michael Vardon,1
+Astra Taylor,Astra Taylor,1
+Saul Levin,Saul Levin,1
+Will Brown,Will Brown,1
+Bitcoin Policy Institute,Bitcoin Policy Institute,1
+Dianne Penn,Dianne Penn,1
+Blake Montgomery,Blake Montgomery,1
+Kevin Andrews,Kevin Andrews,1
+Ron Massingill,Ron Massingill,1
+Nannette Samuelson,Nannette Samuelson,1
+Mark Lowery,Mark Lowery,1
+Paul Bettencourt,Paul Bettencourt,1
+Matt Long,Matt Long,1
+Jim Holcomb,Jim Holcomb,1
+Andrew Mahaleris,Andrew Mahaleris,1
+Brian Crawford,Brian Crawford,1
+Robert Paterson,Robert Paterson,1
+Dan Diorio,Dan Diorio,1
+Kevin Pratt,Kevin Pratt,1
+Steven Murdoch,Steven Murdoch,1
+Secureleap,Secureleap,1
+Brett Guthrie,Brett Guthrie,1
+Ethan Mollick,Ethan Mollick,1
+Dean Baker,Dean Baker,1
+Meredith Whittaker,Meredith Whittaker,1
+Daniel Roberts,Daniel Roberts,1
+NewCore,NewCore,1
+Trajectory Labs,Trajectory Labs,1
+Epoch AI,Epoch AI,1
+Dan McAteer,Dan McAteer,1
+Andrew Curran,Andrew Curran,1
+Palisade Research,Palisade Research,1
+Sara Jacobs,Sara Jacobs,1
+CrowdStrike,CrowdStrike,1
+Rick Orloff,Rick Orloff,1
+Boohai,Boohai,1
+Yassamin Ansari,Yassamin Ansari,1
+Jon Favreau,Jon Favreau,1
+Jemele Hill,Jemele Hill,1
+Andrew Gordon Wilson,Andrew Gordon Wilson,1
+Jim Stewartson,Jim Stewartson,1
+Jamie Dimon,Jamie Dimon,1
+Office of the Comptroller of the Currency,Office of the Comptroller of the Currency,1
+Matt Schwartz,Matt Schwartz,1
+Vince Fong,Vince Fong,1
+Lama Ahmad,Lama Ahmad,1
+Daniel Ho,Daniel Ho,1
+Ben Winters,Ben Winters,1
+Florida Attorney General,Florida Attorney General,1
+Legal Advocates for Safe Science and Technology,Legal Advocates for Safe Science and Technology,1
+Apollo,Apollo,1
+Buck Shlegeris,Buck Shlegeris,1
+Peter Thiel,Peter Thiel,1
+Jack Hibbs,Jack Hibbs,1
+Soryu Forall,Soryu Forall,1
+Kyle Hubbard,Kyle Hubbard,1
+Roberta Metsola,Roberta Metsola,1
+Kaja Kallas,Kaja Kallas,1
+Governments of Estonia and Finland,Governments of Estonia and Finland,1
+Shan,Shan,1
+Andrew Gounardes,Andrew Gounardes,1
+Naveed Hasan,Naveed Hasan,1
+Illinois Families for Public Schools,Illinois Families for Public Schools,1
+Matthew Platkin,Matthew Platkin,1
+Frank-Jürgen Richter,Frank-Jürgen Richter,1

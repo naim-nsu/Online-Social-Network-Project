@@ -1,0 +1,1210 @@
+<?xml version='1.0' encoding='utf-8'?>
+<gexf xmlns="http://www.gexf.net/1.2draft" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.gexf.net/1.2draft http://www.gexf.net/1.2draft/gexf.xsd" version="1.2">
+  <meta lastmodifieddate="2026-12-15">
+    <creator>NetworkX 3.7</creator>
+  </meta>
+  <graph defaultedgetype="undirected" mode="static" name="">
+    <attributes mode="static" class="node">
+      <attribute id="0" title="kind" type="string" />
+      <attribute id="1" title="actor_type" type="string" />
+      <attribute id="2" title="main_stance" type="string" />
+    </attributes>
+    <nodes>
+      <node id="Abdul El-Sayed" label="Abdul El-Sayed">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="A1" label="existential">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="A10" label="governance design">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="A2" label="loss of control &amp; security">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="A3" label="safety not ready">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="A4" label="current harms">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="A5" label="power &amp; accountability">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="Aidan Gomez" label="Aidan Gomez">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="A8" label="race &amp; rivals">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="A9" label="overhyped">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="Ajeya Cotra" label="Ajeya Cotra">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Alan Woodward" label="Alan Woodward">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="academia" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Alex Mallen" label="Alex Mallen">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Alex Sobel" label="Alex Sobel">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Amy Kremer" label="Amy Kremer">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="A6" label="economy">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="Andrea Miotti" label="Andrea Miotti">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Anna Paulina Luna" label="Anna Paulina Luna">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Anna Wang" label="Anna Wang">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Anthony Aguirre" label="Anthony Aguirre">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Anthropic" label="Anthropic">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="A7" label="innovation">
+        <attvalues>
+          <attvalue for="0" value="argument" />
+        </attvalues>
+      </node>
+      <node id="Barack Obama" label="Barack Obama">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Bernie Sanders" label="Bernie Sanders">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Bilal Chughtai" label="Bilal Chughtai">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Bill Gates" label="Bill Gates">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Brendan Steinhauser" label="Brendan Steinhauser">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Brian Barrett" label="Brian Barrett">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Byron Donalds" label="Byron Donalds">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Chamath Palihapitiya" label="Chamath Palihapitiya">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Chinese Foreign Ministry" label="Chinese Foreign Ministry">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Chip Roy" label="Chip Roy">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Chris Lehane" label="Chris Lehane">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Chris Van Hollen" label="Chris Van Hollen">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Clément Delangue" label="Clément Delangue">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Connor Leahy" label="Connor Leahy">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="ControlAI" label="ControlAI">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Cyberspace Administration of China" label="Cyberspace Administration of China">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Daniel Castro" label="Daniel Castro">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Daniel Kokotajlo" label="Daniel Kokotajlo">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Daniel Selsam" label="Daniel Selsam">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Dario Amodei" label="Dario Amodei">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="David Krueger" label="David Krueger">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="academia" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="David Sacks" label="David Sacks">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Demis Hassabis" label="Demis Hassabis">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Don Beyer" label="Don Beyer">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Donald Trump" label="Donald Trump">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Elizabeth Warren" label="Elizabeth Warren">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Elon Musk" label="Elon Musk">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Emil Michael" label="Emil Michael">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Evan Hubinger" label="Evan Hubinger">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Future of Life Institute" label="Future of Life Institute">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Gary Marcus" label="Gary Marcus">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="academia" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Geoffrey Hinton" label="Geoffrey Hinton">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="academia" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Geoffrey Irving" label="Geoffrey Irving">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Gina Hinojosa" label="Gina Hinojosa">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Global Times" label="Global Times">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Greg Abbott" label="Greg Abbott">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Greg Brockman" label="Greg Brockman">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Greg Casar" label="Greg Casar">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Hakeem Jeffries" label="Hakeem Jeffries">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Hot Air" label="Hot Air">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Hugging Face" label="Hugging Face">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="JD Vance" label="JD Vance">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Jack Clark" label="Jack Clark">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Jacob Coxon" label="Jacob Coxon">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Jakub Pachocki" label="Jakub Pachocki">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Jasmine Wang" label="Jasmine Wang">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Jensen Huang" label="Jensen Huang">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="John Kennedy" label="John Kennedy">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Josh Shapiro" label="Josh Shapiro">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Kamala Harris" label="Kamala Harris">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Kathy Hochul" label="Kathy Hochul">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Lance Ulanoff" label="Lance Ulanoff">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Marc Benioff" label="Marc Benioff">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Marcus Williams" label="Marcus Williams">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Marina Favaro" label="Marina Favaro">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Marius Hobbhahn" label="Marius Hobbhahn">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Mark Warner" label="Mark Warner">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Mark Zuckerberg" label="Mark Zuckerberg">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Meta" label="Meta">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Michael Burry" label="Michael Burry">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Michael Kratsios" label="Michael Kratsios">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Microsoft" label="Microsoft">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Mike Johnson" label="Mike Johnson">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Mike Lawler" label="Mike Lawler">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Mustafa Suleyman" label="Mustafa Suleyman">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Nancy Mace" label="Nancy Mace">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Nate Soares" label="Nate Soares">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="New York Post editorial board" label="New York Post editorial board">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Nvidia" label="Nvidia">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Open Secure AI Alliance" label="Open Secure AI Alliance">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="OpenAI" label="OpenAI">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="PJ Media" label="PJ Media">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="PJ Media columnist" label="PJ Media columnist">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Patriot Post" label="Patriot Post">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="PauseAI" label="PauseAI">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Pope Leo XIV" label="Pope Leo XIV">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Rick Scott" label="Rick Scott">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Ro Khanna" label="Ro Khanna">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Sam Altman" label="Sam Altman">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Sarah Heck" label="Sarah Heck">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Satya Nadella" label="Satya Nadella">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Scott Bessent" label="Scott Bessent">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Spencer Cox" label="Spencer Cox">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Stacy Garrity" label="Stacy Garrity">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Steve Bannon" label="Steve Bannon">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Steve Marshall" label="Steve Marshall">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Steve Scalise" label="Steve Scalise">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Stuart Russell" label="Stuart Russell">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="academia" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Sydney Von Arx" label="Sydney Von Arx">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Ted Cruz" label="Ted Cruz">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Ted Lieu" label="Ted Lieu">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Townhall" label="Townhall">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="Tristan Watkins" label="Tristan Watkins">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="industry" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Trump administration" label="Trump administration">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="anti" />
+        </attvalues>
+      </node>
+      <node id="UK government" label="UK government">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Volker Türk" label="Volker Türk">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="international org" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="White House" label="White House">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Wynd Kaufmyn" label="Wynd Kaufmyn">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="civil society" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Xiang Ligang" label="Xiang Ligang">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Yoshua Bengio" label="Yoshua Bengio">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="academia" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+      <node id="Zohran Mamdani" label="Zohran Mamdani">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="government &amp; politics" />
+          <attvalue for="2" value="pro" />
+        </attvalues>
+      </node>
+      <node id="Zoë Schiffer" label="Zoë Schiffer">
+        <attvalues>
+          <attvalue for="0" value="actor" />
+          <attvalue for="1" value="media &amp; other" />
+          <attvalue for="2" value="neutral" />
+        </attvalues>
+      </node>
+    </nodes>
+    <edges>
+      <edge source="Abdul El-Sayed" target="A1" id="0" weight="3" />
+      <edge source="Abdul El-Sayed" target="A10" id="1" weight="2" />
+      <edge source="Abdul El-Sayed" target="A2" id="2" weight="2" />
+      <edge source="Abdul El-Sayed" target="A3" id="3" weight="5" />
+      <edge source="Abdul El-Sayed" target="A4" id="4" weight="2" />
+      <edge source="Abdul El-Sayed" target="A5" id="5" weight="2" />
+      <edge source="A1" target="Ajeya Cotra" id="6" weight="1" />
+      <edge source="A1" target="Alex Mallen" id="7" weight="1" />
+      <edge source="A1" target="Alex Sobel" id="8" weight="1" />
+      <edge source="A1" target="Andrea Miotti" id="9" weight="1" />
+      <edge source="A1" target="Anthropic" id="10" weight="4" />
+      <edge source="A1" target="Bernie Sanders" id="11" weight="29" />
+      <edge source="A1" target="Bilal Chughtai" id="12" weight="1" />
+      <edge source="A1" target="Connor Leahy" id="13" weight="1" />
+      <edge source="A1" target="Daniel Kokotajlo" id="14" weight="2" />
+      <edge source="A1" target="Daniel Selsam" id="15" weight="1" />
+      <edge source="A1" target="Dario Amodei" id="16" weight="19" />
+      <edge source="A1" target="David Krueger" id="17" weight="1" />
+      <edge source="A1" target="Elon Musk" id="18" weight="4" />
+      <edge source="A1" target="Evan Hubinger" id="19" weight="1" />
+      <edge source="A1" target="Geoffrey Hinton" id="20" weight="1" />
+      <edge source="A1" target="Geoffrey Irving" id="21" weight="2" />
+      <edge source="A1" target="Greg Casar" id="22" weight="5" />
+      <edge source="A1" target="Jacob Coxon" id="23" weight="17" />
+      <edge source="A1" target="Marcus Williams" id="24" weight="2" />
+      <edge source="A1" target="Mark Warner" id="25" weight="1" />
+      <edge source="A1" target="Mustafa Suleyman" id="26" weight="1" />
+      <edge source="A1" target="Nate Soares" id="27" weight="2" />
+      <edge source="A1" target="Sam Altman" id="28" weight="9" />
+      <edge source="A1" target="Spencer Cox" id="29" weight="1" />
+      <edge source="A1" target="Stuart Russell" id="30" weight="2" />
+      <edge source="A1" target="Ted Cruz" id="31" weight="1" />
+      <edge source="A1" target="Volker Türk" id="32" weight="1" />
+      <edge source="A1" target="Wynd Kaufmyn" id="33" weight="3" />
+      <edge source="A1" target="Yoshua Bengio" id="34" weight="1" />
+      <edge source="A10" target="Aidan Gomez" id="35" weight="1" />
+      <edge source="A10" target="Alex Sobel" id="36" weight="12" />
+      <edge source="A10" target="Amy Kremer" id="37" weight="1" />
+      <edge source="A10" target="Andrea Miotti" id="38" weight="1" />
+      <edge source="A10" target="Anna Paulina Luna" id="39" weight="1" />
+      <edge source="A10" target="Anthony Aguirre" id="40" weight="1" />
+      <edge source="A10" target="Anthropic" id="41" weight="39" />
+      <edge source="A10" target="Barack Obama" id="42" weight="5" />
+      <edge source="A10" target="Bernie Sanders" id="43" weight="59" />
+      <edge source="A10" target="Bill Gates" id="44" weight="1" />
+      <edge source="A10" target="Byron Donalds" id="45" weight="1" />
+      <edge source="A10" target="Chip Roy" id="46" weight="1" />
+      <edge source="A10" target="Chris Lehane" id="47" weight="5" />
+      <edge source="A10" target="Chris Van Hollen" id="48" weight="1" />
+      <edge source="A10" target="ControlAI" id="49" weight="2" />
+      <edge source="A10" target="Dario Amodei" id="50" weight="154" />
+      <edge source="A10" target="David Krueger" id="51" weight="2" />
+      <edge source="A10" target="David Sacks" id="52" weight="3" />
+      <edge source="A10" target="Demis Hassabis" id="53" weight="7" />
+      <edge source="A10" target="Don Beyer" id="54" weight="1" />
+      <edge source="A10" target="Donald Trump" id="55" weight="10" />
+      <edge source="A10" target="Elon Musk" id="56" weight="10" />
+      <edge source="A10" target="Emil Michael" id="57" weight="1" />
+      <edge source="A10" target="Evan Hubinger" id="58" weight="1" />
+      <edge source="A10" target="Gary Marcus" id="59" weight="1" />
+      <edge source="A10" target="Geoffrey Hinton" id="60" weight="1" />
+      <edge source="A10" target="Geoffrey Irving" id="61" weight="2" />
+      <edge source="A10" target="Gina Hinojosa" id="62" weight="1" />
+      <edge source="A10" target="Greg Abbott" id="63" weight="1" />
+      <edge source="A10" target="Greg Casar" id="64" weight="28" />
+      <edge source="A10" target="Hakeem Jeffries" id="65" weight="1" />
+      <edge source="A10" target="Jack Clark" id="66" weight="6" />
+      <edge source="A10" target="Jacob Coxon" id="67" weight="11" />
+      <edge source="A10" target="Jakub Pachocki" id="68" weight="7" />
+      <edge source="A10" target="Jensen Huang" id="69" weight="10" />
+      <edge source="A10" target="John Kennedy" id="70" weight="2" />
+      <edge source="A10" target="Josh Shapiro" id="71" weight="2" />
+      <edge source="A10" target="Kamala Harris" id="72" weight="5" />
+      <edge source="A10" target="Lance Ulanoff" id="73" weight="2" />
+      <edge source="A10" target="Mark Warner" id="74" weight="1" />
+      <edge source="A10" target="Mark Zuckerberg" id="75" weight="6" />
+      <edge source="A10" target="Microsoft" id="76" weight="2" />
+      <edge source="A10" target="Mike Johnson" id="77" weight="15" />
+      <edge source="A10" target="Mustafa Suleyman" id="78" weight="3" />
+      <edge source="A10" target="Nate Soares" id="79" weight="1" />
+      <edge source="A10" target="OpenAI" id="80" weight="29" />
+      <edge source="A10" target="Pope Leo XIV" id="81" weight="1" />
+      <edge source="A10" target="Sam Altman" id="82" weight="63" />
+      <edge source="A10" target="Sarah Heck" id="83" weight="1" />
+      <edge source="A10" target="Satya Nadella" id="84" weight="2" />
+      <edge source="A10" target="Spencer Cox" id="85" weight="1" />
+      <edge source="A10" target="Stacy Garrity" id="86" weight="1" />
+      <edge source="A10" target="Steve Bannon" id="87" weight="5" />
+      <edge source="A10" target="Stuart Russell" id="88" weight="2" />
+      <edge source="A10" target="Ted Cruz" id="89" weight="3" />
+      <edge source="A10" target="Ted Lieu" id="90" weight="1" />
+      <edge source="A10" target="Trump administration" id="91" weight="1" />
+      <edge source="A10" target="UK government" id="92" weight="2" />
+      <edge source="A10" target="White House" id="93" weight="1" />
+      <edge source="A10" target="Wynd Kaufmyn" id="94" weight="1" />
+      <edge source="A10" target="Yoshua Bengio" id="95" weight="2" />
+      <edge source="A2" target="Aidan Gomez" id="96" weight="1" />
+      <edge source="A2" target="Ajeya Cotra" id="97" weight="1" />
+      <edge source="A2" target="Alex Sobel" id="98" weight="2" />
+      <edge source="A2" target="Andrea Miotti" id="99" weight="1" />
+      <edge source="A2" target="Anna Paulina Luna" id="100" weight="1" />
+      <edge source="A2" target="Anthropic" id="101" weight="20" />
+      <edge source="A2" target="Bernie Sanders" id="102" weight="42" />
+      <edge source="A2" target="Bill Gates" id="103" weight="1" />
+      <edge source="A2" target="Brendan Steinhauser" id="104" weight="3" />
+      <edge source="A2" target="Brian Barrett" id="105" weight="1" />
+      <edge source="A2" target="Chris Lehane" id="106" weight="2" />
+      <edge source="A2" target="Connor Leahy" id="107" weight="1" />
+      <edge source="A2" target="Daniel Kokotajlo" id="108" weight="1" />
+      <edge source="A2" target="Dario Amodei" id="109" weight="116" />
+      <edge source="A2" target="Elon Musk" id="110" weight="8" />
+      <edge source="A2" target="Future of Life Institute" id="111" weight="1" />
+      <edge source="A2" target="Geoffrey Hinton" id="112" weight="4" />
+      <edge source="A2" target="Geoffrey Irving" id="113" weight="1" />
+      <edge source="A2" target="Greg Casar" id="114" weight="10" />
+      <edge source="A2" target="Jack Clark" id="115" weight="3" />
+      <edge source="A2" target="Jacob Coxon" id="116" weight="11" />
+      <edge source="A2" target="Jakub Pachocki" id="117" weight="3" />
+      <edge source="A2" target="Jasmine Wang" id="118" weight="1" />
+      <edge source="A2" target="Jensen Huang" id="119" weight="1" />
+      <edge source="A2" target="Josh Shapiro" id="120" weight="2" />
+      <edge source="A2" target="Kamala Harris" id="121" weight="4" />
+      <edge source="A2" target="Lance Ulanoff" id="122" weight="1" />
+      <edge source="A2" target="Marina Favaro" id="123" weight="2" />
+      <edge source="A2" target="Marius Hobbhahn" id="124" weight="1" />
+      <edge source="A2" target="Mark Warner" id="125" weight="1" />
+      <edge source="A2" target="Mike Johnson" id="126" weight="3" />
+      <edge source="A2" target="Mike Lawler" id="127" weight="1" />
+      <edge source="A2" target="Mustafa Suleyman" id="128" weight="1" />
+      <edge source="A2" target="Nate Soares" id="129" weight="2" />
+      <edge source="A2" target="OpenAI" id="130" weight="36" />
+      <edge source="A2" target="PJ Media columnist" id="131" weight="1" />
+      <edge source="A2" target="Sam Altman" id="132" weight="21" />
+      <edge source="A2" target="Satya Nadella" id="133" weight="1" />
+      <edge source="A2" target="Spencer Cox" id="134" weight="1" />
+      <edge source="A2" target="Steve Marshall" id="135" weight="1" />
+      <edge source="A2" target="Stuart Russell" id="136" weight="1" />
+      <edge source="A2" target="Sydney Von Arx" id="137" weight="1" />
+      <edge source="A2" target="Townhall" id="138" weight="1" />
+      <edge source="A2" target="Yoshua Bengio" id="139" weight="4" />
+      <edge source="A3" target="Aidan Gomez" id="140" weight="1" />
+      <edge source="A3" target="Alan Woodward" id="141" weight="1" />
+      <edge source="A3" target="Alex Mallen" id="142" weight="1" />
+      <edge source="A3" target="Alex Sobel" id="143" weight="2" />
+      <edge source="A3" target="Anna Wang" id="144" weight="1" />
+      <edge source="A3" target="Anthony Aguirre" id="145" weight="1" />
+      <edge source="A3" target="Anthropic" id="146" weight="33" />
+      <edge source="A3" target="Barack Obama" id="147" weight="2" />
+      <edge source="A3" target="Bernie Sanders" id="148" weight="8" />
+      <edge source="A3" target="Bilal Chughtai" id="149" weight="1" />
+      <edge source="A3" target="Connor Leahy" id="150" weight="1" />
+      <edge source="A3" target="Daniel Kokotajlo" id="151" weight="2" />
+      <edge source="A3" target="Daniel Selsam" id="152" weight="2" />
+      <edge source="A3" target="Dario Amodei" id="153" weight="119" />
+      <edge source="A3" target="David Krueger" id="154" weight="1" />
+      <edge source="A3" target="David Sacks" id="155" weight="2" />
+      <edge source="A3" target="Demis Hassabis" id="156" weight="1" />
+      <edge source="A3" target="Elizabeth Warren" id="157" weight="1" />
+      <edge source="A3" target="Emil Michael" id="158" weight="1" />
+      <edge source="A3" target="Evan Hubinger" id="159" weight="1" />
+      <edge source="A3" target="Geoffrey Hinton" id="160" weight="1" />
+      <edge source="A3" target="Greg Brockman" id="161" weight="1" />
+      <edge source="A3" target="Greg Casar" id="162" weight="1" />
+      <edge source="A3" target="Hakeem Jeffries" id="163" weight="2" />
+      <edge source="A3" target="Jack Clark" id="164" weight="4" />
+      <edge source="A3" target="Jacob Coxon" id="165" weight="5" />
+      <edge source="A3" target="Jakub Pachocki" id="166" weight="17" />
+      <edge source="A3" target="Jensen Huang" id="167" weight="8" />
+      <edge source="A3" target="Kamala Harris" id="168" weight="1" />
+      <edge source="A3" target="Lance Ulanoff" id="169" weight="1" />
+      <edge source="A3" target="Marius Hobbhahn" id="170" weight="1" />
+      <edge source="A3" target="Mark Warner" id="171" weight="1" />
+      <edge source="A3" target="Mark Zuckerberg" id="172" weight="12" />
+      <edge source="A3" target="Mike Johnson" id="173" weight="2" />
+      <edge source="A3" target="Mustafa Suleyman" id="174" weight="2" />
+      <edge source="A3" target="Nate Soares" id="175" weight="1" />
+      <edge source="A3" target="OpenAI" id="176" weight="57" />
+      <edge source="A3" target="PauseAI" id="177" weight="2" />
+      <edge source="A3" target="Ro Khanna" id="178" weight="1" />
+      <edge source="A3" target="Sam Altman" id="179" weight="59" />
+      <edge source="A3" target="Satya Nadella" id="180" weight="6" />
+      <edge source="A3" target="Steve Bannon" id="181" weight="2" />
+      <edge source="A3" target="Steve Marshall" id="182" weight="1" />
+      <edge source="A3" target="Stuart Russell" id="183" weight="3" />
+      <edge source="A3" target="Tristan Watkins" id="184" weight="1" />
+      <edge source="A3" target="Trump administration" id="185" weight="1" />
+      <edge source="A3" target="Wynd Kaufmyn" id="186" weight="1" />
+      <edge source="A3" target="Yoshua Bengio" id="187" weight="4" />
+      <edge source="A3" target="Zohran Mamdani" id="188" weight="1" />
+      <edge source="A4" target="Barack Obama" id="189" weight="1" />
+      <edge source="A4" target="Bernie Sanders" id="190" weight="7" />
+      <edge source="A4" target="Brian Barrett" id="191" weight="1" />
+      <edge source="A4" target="Greg Casar" id="192" weight="1" />
+      <edge source="A4" target="Kathy Hochul" id="193" weight="2" />
+      <edge source="A4" target="Mustafa Suleyman" id="194" weight="1" />
+      <edge source="A4" target="PauseAI" id="195" weight="1" />
+      <edge source="A4" target="Stacy Garrity" id="196" weight="1" />
+      <edge source="A4" target="Zohran Mamdani" id="197" weight="5" />
+      <edge source="A5" target="Amy Kremer" id="198" weight="4" />
+      <edge source="A5" target="Barack Obama" id="199" weight="6" />
+      <edge source="A5" target="Bernie Sanders" id="200" weight="23" />
+      <edge source="A5" target="Bill Gates" id="201" weight="1" />
+      <edge source="A5" target="Chamath Palihapitiya" id="202" weight="2" />
+      <edge source="A5" target="Clément Delangue" id="203" weight="1" />
+      <edge source="A5" target="Daniel Kokotajlo" id="204" weight="3" />
+      <edge source="A5" target="Dario Amodei" id="205" weight="8" />
+      <edge source="A5" target="David Krueger" id="206" weight="1" />
+      <edge source="A5" target="David Sacks" id="207" weight="7" />
+      <edge source="A5" target="Donald Trump" id="208" weight="58" />
+      <edge source="A5" target="Emil Michael" id="209" weight="1" />
+      <edge source="A5" target="Gina Hinojosa" id="210" weight="4" />
+      <edge source="A5" target="Greg Casar" id="211" weight="4" />
+      <edge source="A5" target="Hot Air" id="212" weight="2" />
+      <edge source="A5" target="Jacob Coxon" id="213" weight="7" />
+      <edge source="A5" target="Jakub Pachocki" id="214" weight="1" />
+      <edge source="A5" target="Jensen Huang" id="215" weight="9" />
+      <edge source="A5" target="Kamala Harris" id="216" weight="3" />
+      <edge source="A5" target="Marc Benioff" id="217" weight="1" />
+      <edge source="A5" target="Mark Zuckerberg" id="218" weight="5" />
+      <edge source="A5" target="Mike Johnson" id="219" weight="8" />
+      <edge source="A5" target="Mustafa Suleyman" id="220" weight="1" />
+      <edge source="A5" target="Nancy Mace" id="221" weight="1" />
+      <edge source="A5" target="OpenAI" id="222" weight="4" />
+      <edge source="A5" target="Sam Altman" id="223" weight="8" />
+      <edge source="A5" target="Satya Nadella" id="224" weight="2" />
+      <edge source="A5" target="Scott Bessent" id="225" weight="1" />
+      <edge source="A5" target="Stacy Garrity" id="226" weight="1" />
+      <edge source="A5" target="Steve Bannon" id="227" weight="2" />
+      <edge source="A5" target="Townhall" id="228" weight="1" />
+      <edge source="A5" target="Tristan Watkins" id="229" weight="1" />
+      <edge source="A5" target="Yoshua Bengio" id="230" weight="1" />
+      <edge source="A5" target="Zohran Mamdani" id="231" weight="1" />
+      <edge source="Aidan Gomez" target="A8" id="232" weight="1" />
+      <edge source="Aidan Gomez" target="A9" id="233" weight="1" />
+      <edge source="A8" target="Amy Kremer" id="234" weight="1" />
+      <edge source="A8" target="Anna Paulina Luna" id="235" weight="1" />
+      <edge source="A8" target="Anthropic" id="236" weight="19" />
+      <edge source="A8" target="Bilal Chughtai" id="237" weight="1" />
+      <edge source="A8" target="Bill Gates" id="238" weight="2" />
+      <edge source="A8" target="Daniel Castro" id="239" weight="2" />
+      <edge source="A8" target="Dario Amodei" id="240" weight="48" />
+      <edge source="A8" target="David Sacks" id="241" weight="5" />
+      <edge source="A8" target="Demis Hassabis" id="242" weight="1" />
+      <edge source="A8" target="Donald Trump" id="243" weight="159" />
+      <edge source="A8" target="Elon Musk" id="244" weight="1" />
+      <edge source="A8" target="Gary Marcus" id="245" weight="2" />
+      <edge source="A8" target="Global Times" id="246" weight="3" />
+      <edge source="A8" target="Greg Casar" id="247" weight="2" />
+      <edge source="A8" target="Hot Air" id="248" weight="4" />
+      <edge source="A8" target="JD Vance" id="249" weight="3" />
+      <edge source="A8" target="Jack Clark" id="250" weight="3" />
+      <edge source="A8" target="Jacob Coxon" id="251" weight="4" />
+      <edge source="A8" target="Jensen Huang" id="252" weight="5" />
+      <edge source="A8" target="John Kennedy" id="253" weight="2" />
+      <edge source="A8" target="Josh Shapiro" id="254" weight="1" />
+      <edge source="A8" target="Lance Ulanoff" id="255" weight="1" />
+      <edge source="A8" target="Marina Favaro" id="256" weight="1" />
+      <edge source="A8" target="Mark Zuckerberg" id="257" weight="4" />
+      <edge source="A8" target="Michael Burry" id="258" weight="1" />
+      <edge source="A8" target="Michael Kratsios" id="259" weight="1" />
+      <edge source="A8" target="Mike Johnson" id="260" weight="37" />
+      <edge source="A8" target="Mike Lawler" id="261" weight="1" />
+      <edge source="A8" target="Mustafa Suleyman" id="262" weight="1" />
+      <edge source="A8" target="Nancy Mace" id="263" weight="3" />
+      <edge source="A8" target="Nate Soares" id="264" weight="1" />
+      <edge source="A8" target="New York Post editorial board" id="265" weight="1" />
+      <edge source="A8" target="Nvidia" id="266" weight="1" />
+      <edge source="A8" target="OpenAI" id="267" weight="3" />
+      <edge source="A8" target="PJ Media" id="268" weight="1" />
+      <edge source="A8" target="PJ Media columnist" id="269" weight="1" />
+      <edge source="A8" target="Patriot Post" id="270" weight="4" />
+      <edge source="A8" target="Pope Leo XIV" id="271" weight="1" />
+      <edge source="A8" target="Rick Scott" id="272" weight="1" />
+      <edge source="A8" target="Sam Altman" id="273" weight="3" />
+      <edge source="A8" target="Sarah Heck" id="274" weight="1" />
+      <edge source="A8" target="Scott Bessent" id="275" weight="9" />
+      <edge source="A8" target="Steve Scalise" id="276" weight="3" />
+      <edge source="A8" target="Ted Cruz" id="277" weight="6" />
+      <edge source="A8" target="Townhall" id="278" weight="3" />
+      <edge source="A8" target="Trump administration" id="279" weight="7" />
+      <edge source="A8" target="White House" id="280" weight="2" />
+      <edge source="A8" target="Xiang Ligang" id="281" weight="1" />
+      <edge source="A9" target="Chamath Palihapitiya" id="282" weight="3" />
+      <edge source="A9" target="Chinese Foreign Ministry" id="283" weight="4" />
+      <edge source="A9" target="Chip Roy" id="284" weight="1" />
+      <edge source="A9" target="David Sacks" id="285" weight="30" />
+      <edge source="A9" target="Donald Trump" id="286" weight="111" />
+      <edge source="A9" target="Elon Musk" id="287" weight="2" />
+      <edge source="A9" target="Emil Michael" id="288" weight="1" />
+      <edge source="A9" target="Global Times" id="289" weight="1" />
+      <edge source="A9" target="Hot Air" id="290" weight="4" />
+      <edge source="A9" target="JD Vance" id="291" weight="5" />
+      <edge source="A9" target="Jacob Coxon" id="292" weight="1" />
+      <edge source="A9" target="Jensen Huang" id="293" weight="12" />
+      <edge source="A9" target="Lance Ulanoff" id="294" weight="1" />
+      <edge source="A9" target="Mark Warner" id="295" weight="1" />
+      <edge source="A9" target="Mark Zuckerberg" id="296" weight="2" />
+      <edge source="A9" target="Michael Burry" id="297" weight="6" />
+      <edge source="A9" target="Mike Johnson" id="298" weight="4" />
+      <edge source="A9" target="New York Post editorial board" id="299" weight="2" />
+      <edge source="A9" target="Patriot Post" id="300" weight="6" />
+      <edge source="A9" target="Steve Bannon" id="301" weight="2" />
+      <edge source="A9" target="Steve Scalise" id="302" weight="2" />
+      <edge source="A9" target="Ted Cruz" id="303" weight="1" />
+      <edge source="A9" target="Ted Lieu" id="304" weight="1" />
+      <edge source="A9" target="Townhall" id="305" weight="3" />
+      <edge source="A9" target="White House" id="306" weight="1" />
+      <edge source="A9" target="Zohran Mamdani" id="307" weight="1" />
+      <edge source="Amy Kremer" target="A6" id="308" weight="1" />
+      <edge source="A6" target="Donald Trump" id="309" weight="36" />
+      <edge source="A6" target="Elon Musk" id="310" weight="1" />
+      <edge source="A6" target="Jensen Huang" id="311" weight="6" />
+      <edge source="A6" target="Nvidia" id="312" weight="2" />
+      <edge source="A6" target="PJ Media" id="313" weight="1" />
+      <edge source="A6" target="Patriot Post" id="314" weight="1" />
+      <edge source="A6" target="Townhall" id="315" weight="1" />
+      <edge source="A6" target="Trump administration" id="316" weight="1" />
+      <edge source="A6" target="Zoë Schiffer" id="317" weight="1" />
+      <edge source="Anthropic" target="A7" id="318" weight="1" />
+      <edge source="A7" target="Barack Obama" id="319" weight="1" />
+      <edge source="A7" target="Clément Delangue" id="320" weight="2" />
+      <edge source="A7" target="Cyberspace Administration of China" id="321" weight="1" />
+      <edge source="A7" target="Dario Amodei" id="322" weight="3" />
+      <edge source="A7" target="David Sacks" id="323" weight="2" />
+      <edge source="A7" target="Donald Trump" id="324" weight="8" />
+      <edge source="A7" target="Elon Musk" id="325" weight="2" />
+      <edge source="A7" target="Greg Brockman" id="326" weight="1" />
+      <edge source="A7" target="Hugging Face" id="327" weight="2" />
+      <edge source="A7" target="Jensen Huang" id="328" weight="6" />
+      <edge source="A7" target="Kamala Harris" id="329" weight="1" />
+      <edge source="A7" target="Mark Zuckerberg" id="330" weight="2" />
+      <edge source="A7" target="Meta" id="331" weight="2" />
+      <edge source="A7" target="Michael Kratsios" id="332" weight="1" />
+      <edge source="A7" target="Microsoft" id="333" weight="2" />
+      <edge source="A7" target="Mike Johnson" id="334" weight="4" />
+      <edge source="A7" target="Mustafa Suleyman" id="335" weight="1" />
+      <edge source="A7" target="Nvidia" id="336" weight="7" />
+      <edge source="A7" target="Open Secure AI Alliance" id="337" weight="1" />
+      <edge source="A7" target="OpenAI" id="338" weight="5" />
+      <edge source="A7" target="PJ Media" id="339" weight="1" />
+      <edge source="A7" target="PJ Media columnist" id="340" weight="1" />
+      <edge source="A7" target="Sam Altman" id="341" weight="1" />
+      <edge source="A7" target="Ted Cruz" id="342" weight="1" />
+      <edge source="A7" target="Townhall" id="343" weight="3" />
+      <edge source="A7" target="White House" id="344" weight="1" />
+    </edges>
+  </graph>
+</gexf>
